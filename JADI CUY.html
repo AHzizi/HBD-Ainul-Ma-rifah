@@ -1,0 +1,2717 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+  <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Happy 24th Birthday, Ainul Ma'rifah ♡</title>
+
+      <!-- Open Graph / WhatsApp / Facebook Preview -->
+      <meta property="og:type" content="website" />
+      <meta property="og:url" content="https://domain-kamu.vercel.app/" />
+      <meta property="og:title" content="Untuk Ainul Ma'rifah Tersayang ♡" />
+      <meta
+        property="og:description"
+      />
+      <meta property="og:image" content="https://domain-kamu.vercel.app/og.png" />
+      <meta property="og:image:width" content="1200" />
+      <meta property="og:image:height" content="630" />
+
+      <!-- Twitter / X Large Image Preview -->
+      <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:title" content="Untuk Ainul Ma'rifah Tersayang ♡" />
+      <meta
+        name="twitter:description"
+        content="Kejutan spesial di hari ulang tahunmu yang ke-24. Semoga harimu dipenuhi kebahagiaan, tawa, dan kenangan indah ♡"
+      />
+      <meta name="twitter:image" content="https://domain-kamu.vercel.app/og.png" />
+
+      <!-- Google Fonts: Fredoka, Quicksand, Nunito, and Caveat for Diary Handwriting -->
+      <link rel="preconnect" href="https://fonts.googleapis.com" />
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+      <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&family=Quicksand:wght@600;700&display=swap"
+        rel="stylesheet"
+      />
+
+      <!-- Tailwind CSS CDN -->
+      <script src="https://cdn.tailwindcss.com"></script>
+      <script>
+        if (window.tailwind) {
+          window.tailwind.config = {
+            theme: {
+              extend: {
+                colors: {
+                  pastelPink: "#FFB6D9",
+                  softPurple: "#C9A7FF",
+                  lavender: "#E7D9FF",
+                  lightPink: "#FFE1F0",
+                  deepPurple: "#8051B5",
+                  softBlue: "#D8E9FF",
+                },
+                fontFamily: {
+                  display: ["Fredoka", "Quicksand", "sans-serif"],
+                  vn: ["Quicksand", "Nunito", "sans-serif"],
+                  body: ["Nunito", "sans-serif"],
+                  diary: ["Caveat", "Quicksand", "cursive"],
+                },
+              },
+            },
+          };
+        }
+      </script>
+
+      <!-- Custom MiSide-Inspired Pastel Visual Novel Styles & Animations -->
+      <style>
+        :root {
+          --pastel-pink: #FFB6D9;
+          --soft-purple: #C9A7FF;
+          --lavender: #E7D9FF;
+          --light-pink: #FFE1F0;
+          --pure-white: #FFFFFF;
+          --deep-purple: #8051B5;
+          --soft-blue: #D8E9FF;
+          --hot-pink: #E85D9E;
+        }
+
+        /* Strictly Bright Pastel Light Theme (No Dark Mode) */
+        html {
+          color-scheme: light;
+          scroll-behavior: smooth;
+        }
+
+        * {
+          box-sizing: border-box;
+          -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+          margin: 0;
+          font-family: "Nunito", "Quicksand", sans-serif;
+          color: #53337A;
+          background: linear-gradient(
+            135deg,
+            #FFE1F0 0%,
+            #F6EAFF 32%,
+            #E7D9FF 68%,
+            #D8E9FF 100%
+          );
+          background-size: 240% 240%;
+          animation: pastelGradientDrift 18s ease-in-out infinite;
+          overflow-x: hidden;
+          min-height: 100vh;
+          position: relative;
+        }
+
+        @keyframes pastelGradientDrift {
+          0% { background-position: 0% 50%; }
+          50% { background-position: 100% 50%; }
+          100% { background-position: 0% 50%; }
+        }
+
+        /* Font Helpers */
+        .font-display {
+          font-family: "Fredoka", "Quicksand", sans-serif;
+        }
+
+        .font-vn {
+          font-family: "Quicksand", "Nunito", sans-serif;
+        }
+
+        .font-diary {
+          font-family: "Caveat", "Quicksand", cursive;
+        }
+
+        .text-deepPurple {
+          color: #8051B5;
+        }
+
+        .text-pastelPink {
+          color: #FFB6D9;
+        }
+
+        .text-softPurple {
+          color: #C9A7FF;
+        }
+
+        /* Cute Polka-Dot & Sparkle Grid Overlay */
+        .bg-cute-pattern {
+          background-image:
+            radial-gradient(rgba(255, 182, 217, 0.35) 2px, transparent 2px),
+            radial-gradient(rgba(201, 167, 255, 0.3) 2px, transparent 2px);
+          background-size: 44px 44px;
+          background-position: 0 0, 22px 22px;
+        }
+
+        /* MiSide Visual Novel Window Frame */
+        .vn-window {
+          background: rgba(255, 255, 255, 0.94);
+          backdrop-filter: blur(12px);
+          -webkit-backdrop-filter: blur(12px);
+          border: 3px solid #FFB6D9;
+          border-radius: 26px;
+          box-shadow:
+            0 14px 35px rgba(128, 81, 181, 0.14),
+            0 4px 12px rgba(255, 182, 217, 0.32),
+            inset 0 0 0 2px rgba(255, 255, 255, 0.9);
+          overflow: hidden;
+        }
+
+        .vn-window-purple {
+          border-color: #C9A7FF;
+        }
+
+        .vn-titlebar {
+          background: linear-gradient(90deg, #FFB6D9 0%, #D9B4FF 55%, #C9A7FF 100%);
+          padding: 10px 18px;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          border-bottom: 2px solid rgba(255, 255, 255, 0.75);
+        }
+
+        .vn-dot {
+          width: 11px;
+          height: 11px;
+          border-radius: 9999px;
+          background: #FFFFFF;
+          box-shadow: 0 1px 3px rgba(128, 81, 181, 0.25);
+        }
+
+        /* Gradient Text */
+        .text-gradient-cute {
+          background: linear-gradient(135deg, #E85D9E 0%, #9C6ADE 55%, #8051B5 100%);
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+          background-clip: text;
+        }
+
+        /* Spring-Like MiSide Pill Buttons */
+        .btn-cute {
+          font-family: "Fredoka", "Quicksand", sans-serif;
+          font-weight: 600;
+          border-radius: 9999px;
+          transition:
+            transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1),
+            box-shadow 0.25s ease,
+            filter 0.25s ease;
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          gap: 0.5rem;
+          cursor: pointer;
+          user-select: none;
+          text-decoration: none;
+        }
+
+        .btn-cute:hover {
+          transform: translateY(-3px) scale(1.035);
+        }
+
+        .btn-cute:active {
+          transform: translateY(2px) scale(0.95);
+        }
+
+        .btn-primary-pink {
+          background: linear-gradient(135deg, #FF9ECE 0%, #FFB6D9 48%, #C9A7FF 100%);
+          color: #FFFFFF;
+          border: 2.5px solid #FFFFFF;
+          box-shadow:
+            0 6px 0 #D989B5,
+            0 12px 24px rgba(232, 93, 158, 0.34);
+          text-shadow: 0 1px 2px rgba(128, 81, 181, 0.35);
+        }
+
+        .btn-secondary-lavender {
+          background: #FFFFFF;
+          color: #8051B5;
+          border: 2.5px solid #C9A7FF;
+          box-shadow:
+            0 5px 0 #D5BCFF,
+            0 10px 20px rgba(128, 81, 181, 0.14);
+        }
+
+        /* MiSide Pop-up Entrance & Exit Animations */
+        @keyframes popWindowEnter {
+          0% {
+            opacity: 0;
+            transform: scale(0.74) rotate(-2.5deg) translateY(20px);
+          }
+          62% {
+            opacity: 1;
+            transform: scale(1.04) rotate(0.9deg) translateY(-4px);
+          }
+          82% {
+            transform: scale(0.985) rotate(-0.3deg) translateY(1px);
+          }
+          100% {
+            opacity: 1;
+            transform: scale(1) rotate(0deg) translateY(0);
+          }
+        }
+
+        @keyframes popWindowExit {
+          0% {
+            opacity: 1;
+            transform: scale(1) rotate(0deg);
+          }
+          100% {
+            opacity: 0;
+            transform: scale(0.8) rotate(2deg) translateY(14px);
+          }
+        }
+
+        .animate-pop-enter {
+          animation: popWindowEnter 0.54s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+        }
+
+        .animate-pop-exit {
+          animation: popWindowExit 0.28s ease-in forwards;
+        }
+
+        /* Floating & Ambient Keyframes */
+        @keyframes floatSlow {
+          0%, 100% { transform: translateY(0px) rotate(0deg); }
+          50% { transform: translateY(-10px) rotate(3deg); }
+        }
+
+        @keyframes floatReverse {
+          0%, 100% { transform: translateY(0px) rotate(0deg); }
+          50% { transform: translateY(8px) rotate(-3deg); }
+        }
+
+        @keyframes pulseSparkle {
+          0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.9; }
+          50% { transform: scale(1.26) rotate(16deg); opacity: 1; }
+        }
+
+        @keyframes companionIdle {
+          0%, 100% { transform: translateY(0) scaleY(1); }
+          50% { transform: translateY(-4px) scaleY(1.02); }
+        }
+
+        @keyframes companionTalkBounce {
+          0%, 100% { transform: translateY(0) scale(1); }
+          30% { transform: translateY(-8px) scale(1.06, 0.96); }
+          60% { transform: translateY(-2px) scale(0.98, 1.03); }
+        }
+
+        @keyframes blinkEyes {
+          0%, 92%, 100% { transform: scaleY(1); }
+          95% { transform: scaleY(0.1); }
+        }
+
+        @keyframes cursorBlink {
+          0%, 49% { opacity: 1; }
+          50%, 100% { opacity: 0; }
+        }
+
+        .animate-float {
+          animation: floatSlow 4.2s ease-in-out infinite;
+        }
+
+        .animate-float-reverse {
+          animation: floatReverse 4.8s ease-in-out infinite;
+        }
+
+        .animate-sparkle {
+          animation: pulseSparkle 2.5s ease-in-out infinite;
+        }
+
+        .animate-companion-idle {
+          animation: companionIdle 3.2s ease-in-out infinite;
+          transform-origin: bottom center;
+        }
+
+        .animate-companion-talk {
+          animation: companionTalkBounce 0.55s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .companion-eye {
+          transform-origin: center;
+          animation: blinkEyes 4.5s infinite;
+        }
+
+        .vn-cursor {
+          display: inline-block;
+          color: #E85D9E;
+          font-weight: 800;
+          margin-left: 2px;
+          animation: cursorBlink 0.8s infinite;
+        }
+
+        /* MiSide Pink-Purple Gradient Scene Wipe */
+        .scene-wipe-overlay {
+          position: fixed;
+          inset: 0;
+          z-index: 55;
+          pointer-events: none;
+          background: linear-gradient(125deg, #FFB6D9 0%, #E7D9FF 50%, #C9A7FF 100%);
+          opacity: 0;
+          transform: translateX(-105%) skewX(-8deg);
+        }
+
+        @keyframes sceneWipeSweep {
+          0% {
+            opacity: 0.95;
+            transform: translateX(-105%) skewX(-8deg);
+          }
+          48% {
+            opacity: 0.98;
+            transform: translateX(0%) skewX(0deg);
+          }
+          100% {
+            opacity: 0;
+            transform: translateX(105%) skewX(8deg);
+          }
+        }
+
+        .scene-wipe-active {
+          animation: sceneWipeSweep 0.72s cubic-bezier(0.65, 0, 0.35, 1) forwards;
+        }
+
+        /* ==========================================================================
+          PINK 2-SIDED SCRAPBOOK GALLERY MODAL & 3D BOOK PAGE-TURN ANIMATIONS
+          ========================================================================== */
+        .pink-book-overlay {
+          opacity: 0;
+          transition: opacity 0.35s ease;
+        }
+
+        .pink-book-overlay.is-open {
+          opacity: 1;
+        }
+
+        .pink-book-cover {
+          background: linear-gradient(135deg, #FF9ECE 0%, #FFB6D9 48%, #E5B8FF 100%);
+          border: 3.5px solid #FFFFFF;
+          border-radius: 26px;
+          box-shadow:
+            0 10px 0 #D989B5,
+            0 24px 55px rgba(128, 81, 181, 0.32);
+          perspective: 1800px;
+          transform: scale(0.86) translateY(18px);
+          opacity: 0;
+          transition:
+            transform 0.48s cubic-bezier(0.34, 1.56, 0.64, 1),
+            opacity 0.35s ease;
+        }
+
+        .pink-book-overlay.is-open .pink-book-cover {
+          transform: scale(1) translateY(0);
+          opacity: 1;
+        }
+
+        .pink-book-overlay.is-closing {
+          opacity: 0;
+        }
+
+        .pink-book-overlay.is-closing .pink-book-cover {
+          transform: scale(0.88) translateY(14px);
+          opacity: 0;
+          transition: transform 0.28s ease, opacity 0.26s ease;
+        }
+
+        .pink-book-spread {
+          position: relative;
+          background: #FFF6FB;
+          border-radius: 20px;
+          border: 2px solid #FFD1E8;
+          box-shadow: inset 0 0 24px rgba(255, 182, 217, 0.28);
+          transform-style: preserve-3d;
+          touch-action: pan-y;
+          user-select: none;
+        }
+
+        /* Realistic Center Book Spine Crease */
+        .pink-book-spine {
+          position: absolute;
+          top: 0;
+          bottom: 0;
+          left: 50%;
+          width: 24px;
+          transform: translateX(-50%);
+          background: linear-gradient(
+            90deg,
+            rgba(232, 93, 158, 0) 0%,
+            rgba(232, 93, 158, 0.14) 38%,
+            rgba(128, 81, 181, 0.22) 50%,
+            rgba(232, 93, 158, 0.14) 62%,
+            rgba(232, 93, 158, 0) 100%
+          );
+          pointer-events: none;
+          z-index: 15;
+        }
+
+        .pink-book-spine::after {
+          content: "";
+          position: absolute;
+          top: 8px;
+          bottom: 8px;
+          left: 50%;
+          width: 1.5px;
+          transform: translateX(-50%);
+          background: repeating-linear-gradient(
+            to bottom,
+            rgba(128, 81, 181, 0.35) 0px,
+            rgba(128, 81, 181, 0.35) 6px,
+            transparent 6px,
+            transparent 12px
+          );
+        }
+
+        .pink-book-page-left {
+          background: linear-gradient(90deg, #FFF8FC 0%, #FFF2F9 88%, #FCE3F1 100%);
+          border-radius: 18px 0 0 18px;
+        }
+
+        .pink-book-page-right {
+          background: linear-gradient(270deg, #FFF8FC 0%, #FFF2F9 88%, #FCE3F1 100%);
+          border-radius: 0 18px 18px 0;
+        }
+
+        /* 3D Animated Turning Page Leaf Overlay */
+        .book-turning-leaf {
+          position: absolute;
+          top: 0;
+          bottom: 0;
+          width: 50%;
+          z-index: 25;
+          pointer-events: none;
+          backface-visibility: hidden;
+          box-shadow: 0 10px 28px rgba(128, 81, 181, 0.25);
+        }
+
+        .book-turning-leaf.turn-next {
+          right: 0;
+          transform-origin: left center;
+          border-radius: 0 18px 18px 0;
+          background: linear-gradient(270deg, #FFE4F2 0%, #FFD4EA 85%, #F4B8DA 100%);
+          border-left: 2px solid rgba(128, 81, 181, 0.25);
+          animation: flipBookLeafNext 0.58s cubic-bezier(0.45, 0.05, 0.35, 1) forwards;
+        }
+
+        .book-turning-leaf.turn-prev {
+          left: 0;
+          transform-origin: right center;
+          border-radius: 18px 0 0 18px;
+          background: linear-gradient(90deg, #FFE4F2 0%, #FFD4EA 85%, #F4B8DA 100%);
+          border-right: 2px solid rgba(128, 81, 181, 0.25);
+          animation: flipBookLeafPrev 0.58s cubic-bezier(0.45, 0.05, 0.35, 1) forwards;
+        }
+
+        @keyframes flipBookLeafNext {
+          0% {
+            transform: rotateY(0deg);
+            opacity: 0.96;
+          }
+          50% {
+            transform: rotateY(-95deg);
+            filter: brightness(0.95);
+            opacity: 1;
+          }
+          100% {
+            transform: rotateY(-180deg);
+            opacity: 0;
+          }
+        }
+
+        @keyframes flipBookLeafPrev {
+          0% {
+            transform: rotateY(0deg);
+            opacity: 0.96;
+          }
+          50% {
+            transform: rotateY(95deg);
+            filter: brightness(0.95);
+            opacity: 1;
+          }
+          100% {
+            transform: rotateY(180deg);
+            opacity: 0;
+          }
+        }
+
+        @keyframes pageContentFade {
+          0% { opacity: 0.25; transform: scale(0.97); }
+          100% { opacity: 1; transform: scale(1); }
+        }
+
+        .book-spread-refresh {
+          animation: pageContentFade 0.42s ease-out;
+        }
+
+        /* ==========================================================================
+          ROMANTIC DIARY / BOOK-PAGE MODAL STYLES ("13 DES 2026")
+          ========================================================================== */
+        .diary-modal-overlay {
+          opacity: 0;
+          transition: opacity 0.34s ease;
+        }
+
+        .diary-modal-overlay.is-open {
+          opacity: 1;
+        }
+
+        .diary-book-page {
+          background-color: #FFF9FC;
+          background-image:
+            linear-gradient(90deg, transparent 43px, rgba(255, 158, 206, 0.55) 43px, rgba(255, 158, 206, 0.55) 45px, transparent 45px),
+            repeating-linear-gradient(
+              to bottom,
+              transparent 0px,
+              transparent 31px,
+              rgba(201, 167, 255, 0.36) 31px,
+              rgba(201, 167, 255, 0.36) 32px,
+              transparent 32px,
+              transparent 63px,
+              rgba(255, 182, 217, 0.44) 63px,
+              rgba(255, 182, 217, 0.44) 64px
+            ),
+            radial-gradient(circle at top left, rgba(255, 225, 240, 0.65), transparent 55%),
+            radial-gradient(circle at bottom right, rgba(231, 217, 255, 0.65), transparent 55%);
+          border: 3px solid #FFB6D9;
+          border-radius: 26px;
+          box-shadow:
+            inset 12px 0 22px -12px rgba(128, 81, 181, 0.22),
+            0 0 0 5px rgba(255, 255, 255, 0.88),
+            0 24px 60px rgba(128, 81, 181, 0.28),
+            0 8px 20px rgba(255, 182, 217, 0.35);
+          transform: scale(0.84) rotate(-2.5deg) translateY(20px);
+          opacity: 0;
+          transition:
+            transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1),
+            opacity 0.36s ease;
+        }
+
+        .diary-modal-overlay.is-open .diary-book-page {
+          transform: scale(1) rotate(0deg) translateY(0);
+          opacity: 1;
+        }
+
+        .diary-modal-overlay.is-closing {
+          opacity: 0;
+        }
+
+        .diary-modal-overlay.is-closing .diary-book-page {
+          transform: scale(0.86) rotate(2deg) translateY(14px);
+          opacity: 0;
+          transition:
+            transform 0.28s ease,
+            opacity 0.26s ease;
+        }
+
+        .diary-line-text {
+          line-height: 32px;
+        }
+
+        .diary-paragraph-reveal {
+          opacity: 0;
+          transform: translateY(8px);
+          transition: opacity 0.48s ease, transform 0.48s ease;
+        }
+
+        .diary-modal-overlay.is-open .diary-paragraph-reveal {
+          opacity: 1;
+          transform: translateY(0);
+        }
+
+        /* ==========================================================================
+          24TH BIRTHDAY CAKE & NUMBER 24 TOPPER ANIMATIONS
+          ========================================================================== */
+        @keyframes floatTopper24 {
+          0%, 100% {
+            transform: translateY(0px) rotate(-2deg) scale(1);
+          }
+          50% {
+            transform: translateY(-9px) rotate(2deg) scale(1.04);
+          }
+        }
+
+        @keyframes celebrateTopper24 {
+          0% { transform: scale(1) rotate(0deg); }
+          25% { transform: scale(1.24) rotate(-6deg) translateY(-12px); }
+          50% { transform: scale(1.18) rotate(6deg) translateY(-6px); }
+          75% { transform: scale(1.22) rotate(-3deg) translateY(-10px); }
+          100% { transform: scale(1) rotate(0deg) translateY(0); }
+        }
+
+        .topper-24-wrapper {
+          animation: floatTopper24 3.4s ease-in-out infinite;
+          filter: drop-shadow(0 8px 18px rgba(232, 93, 158, 0.38));
+        }
+
+        .topper-24-celebrate {
+          animation: celebrateTopper24 0.85s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .topper-24-text {
+          font-family: "Fredoka", sans-serif;
+          font-weight: 700;
+          background: linear-gradient(180deg, #FF7EB9 0%, #FFB6D9 42%, #C9A7FF 75%, #8051B5 100%);
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+          background-clip: text;
+          -webkit-text-stroke: 3px #FFFFFF;
+          text-shadow: 0 5px 0 rgba(128, 81, 181, 0.25);
+        }
+
+        .candle-flame {
+          transform-origin: center bottom;
+          animation: flameFlicker 0.85s ease-in-out infinite alternate;
+          transition: opacity 0.55s ease, transform 0.55s ease;
+        }
+
+        @keyframes flameFlicker {
+          0% { transform: scale(1) rotate(-3deg); }
+          100% { transform: scale(1.14, 0.92) rotate(3deg); }
+        }
+
+        .candle-blown .candle-flame {
+          opacity: 0;
+          transform: scale(0.1) translateY(-8px);
+          animation: none;
+        }
+
+        .candle-smoke {
+          opacity: 0;
+          transform: translateY(0);
+        }
+
+        .candle-blown .candle-smoke {
+          animation: smokeRise 1.4s ease-out forwards;
+        }
+
+        @keyframes smokeRise {
+          0% { opacity: 0.85; transform: translateY(0) scale(0.7); }
+          100% { opacity: 0; transform: translateY(-22px) scale(1.5); }
+        }
+
+        @keyframes cakeCelebrateBounce {
+          0%, 100% { transform: scale(1); }
+          25% { transform: scale(1.07, 0.94); }
+          50% { transform: scale(0.96, 1.05); }
+          75% { transform: scale(1.03, 0.98); }
+        }
+
+        .cake-bounce {
+          animation: cakeCelebrateBounce 0.72s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        /* Progressive Section Reveal */
+        .reveal-section {
+          opacity: 0;
+          transform: translateY(28px) scale(0.975);
+          filter: blur(4px);
+          transition:
+            opacity 0.72s cubic-bezier(0.22, 1, 0.36, 1),
+            transform 0.72s cubic-bezier(0.22, 1, 0.36, 1),
+            filter 0.72s ease;
+        }
+
+        .reveal-section.is-visible {
+          opacity: 1;
+          transform: translateY(0) scale(1);
+          filter: blur(0);
+        }
+
+        /* Floating Ambient Hearts, Petals & Twinkling Stars */
+        .ambient-float-item {
+          position: fixed;
+          bottom: -40px;
+          pointer-events: none;
+          z-index: 5;
+          animation: riseAndFade linear forwards;
+        }
+
+        @keyframes riseAndFade {
+          0% {
+            transform: translateY(0) translateX(0) scale(0.7) rotate(0deg);
+            opacity: 0;
+          }
+          15% {
+            opacity: 0.75;
+          }
+          85% {
+            opacity: 0.55;
+          }
+          100% {
+            transform: translateY(-110vh) translateX(var(--drift-x, 25px)) scale(1.12) rotate(22deg);
+            opacity: 0;
+          }
+        }
+
+        .ambient-star-twinkle {
+          position: fixed;
+          pointer-events: none;
+          z-index: 4;
+          animation: starTwinkleFade 3.4s ease-in-out forwards;
+        }
+
+        @keyframes starTwinkleFade {
+          0%, 100% { opacity: 0; transform: scale(0.4) rotate(0deg); }
+          50% { opacity: 0.85; transform: scale(1.15) rotate(25deg); }
+        }
+
+        /* Desktop Cursor Sparkle Particle */
+        .cursor-sparkle {
+          position: fixed;
+          pointer-events: none;
+          z-index: 45;
+          font-size: 13px;
+          animation: cursorSparklePop 0.75s ease-out forwards;
+        }
+
+        @keyframes cursorSparklePop {
+          0% { opacity: 1; transform: translate(-50%, -50%) scale(0.6); }
+          100% { opacity: 0; transform: translate(-50%, -140%) scale(1.25) rotate(25deg); }
+        }
+
+        /* Celebration Confetti & Ribbons */
+        .confetti-piece {
+          position: fixed;
+          pointer-events: none;
+          z-index: 60;
+          will-change: transform, opacity;
+        }
+
+        /* Respect Reduced Motion Accessibility */
+        @media (prefers-reduced-motion: reduce) {
+          *, *::before, *::after {
+            animation-duration: 0.01ms !important;
+            animation-iteration-count: 1 !important;
+            transition-duration: 0.01ms !important;
+            scroll-behavior: auto !important;
+          }
+          .reveal-section {
+            opacity: 1 !important;
+            transform: none !important;
+            filter: none !important;
+          }
+        }
+      </style>
+  </head>
+
+  <body class="bg-cute-pattern selection:bg-[#FFB6D9] selection:text-white">
+    <!-- ========================================================================
+         AUDIO ELEMENT (Manually place your song at /public/music/birthday.mp3)
+         ======================================================================== -->
+    <audio id="bg-music" loop preload="auto">
+      <source src="/music/love.mp3" type="audio/mpeg" />
+    </audio>
+
+    <!-- MiSide Pink-Purple Gradient Scene Wipe Overlay -->
+    <div id="scene-wipe" class="scene-wipe-overlay" aria-hidden="true"></div>
+
+    <!-- Ambient Background Particles Container (Hearts, Stars & Petals) -->
+    <div id="ambient-hearts-layer" aria-hidden="true"></div>
+
+    <!-- ========================================================================
+         1. INITIAL LOADING SCREEN
+         ======================================================================== -->
+    <div
+      id="loading-screen"
+      class="fixed inset-0 z-50 flex flex-col items-center justify-center px-6 bg-gradient-to-br from-[#FFE1F0] via-[#E7D9FF] to-[#D8E9FF] transition-opacity duration-500"
+    >
+      <div class="vn-window max-w-sm w-full text-center animate-pop-enter">
+        <div class="vn-titlebar">
+          <div class="flex items-center gap-2">
+            <span class="vn-dot"></span>
+            <span class="vn-dot"></span>
+            <span class="vn-dot"></span>
+          </div>
+          <span class="font-display text-white text-xs tracking-wider uppercase drop-shadow-sm">
+            System_Boot.vn
+          </span>
+        </div>
+
+        <div class="p-8">
+          <div class="relative w-20 h-20 mx-auto mb-4 flex items-center justify-center">
+            <div class="absolute inset-0 rounded-full bg-[#FFE1F0] animate-ping opacity-60"></div>
+            <div class="relative w-16 h-16 rounded-full bg-gradient-to-tr from-[#FFB6D9] to-[#C9A7FF] flex items-center justify-center text-white text-3xl shadow-md">
+              ♡
+            </div>
+          </div>
+
+          <p class="font-display text-xl font-bold text-deepPurple mb-1">
+            Memuat Kejutan Spesial...
+          </p>
+          <p class="font-vn text-sm text-[#75539E] mb-5">
+            Menyiapkan dunia ulang tahun ke-24 untuk Ainul ♡
+          </p>
+
+          <!-- Cute Progress Bar -->
+          <div class="w-full h-3.5 bg-[#FFE1F0] rounded-full p-0.5 border border-[#FFB6D9] overflow-hidden">
+            <div
+              id="loading-bar"
+              class="h-full w-0 rounded-full bg-gradient-to-r from-[#FF9ECE] via-[#C9A7FF] to-[#8051B5] transition-all duration-300"
+            ></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========================================================================
+         2. MISIDE-INSPIRED MUSIC CONFIRMATION POP-UP MODAL
+         ======================================================================== -->
+    <div
+      id="music-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="music-modal-title"
+      class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-[#8051B5]/35 backdrop-blur-md transition-opacity duration-300"
+    >
+      <div id="music-modal-card" class="vn-window max-w-md w-full relative animate-pop-enter">
+        <div class="vn-titlebar">
+          <div class="flex items-center gap-2">
+            <span class="vn-dot"></span>
+            <span class="vn-dot"></span>
+            <span class="vn-dot"></span>
+            <span class="font-display text-white text-xs sm:text-sm tracking-wide ml-1 drop-shadow-sm">
+              Audio_Prompt.exe ♡
+            </span>
+          </div>
+          <span class="text-white text-sm">♪</span>
+        </div>
+
+        <div class="p-6 sm:p-8 text-center relative">
+          <span class="absolute top-4 left-5 text-pastelPink text-xl animate-float select-none">♡</span>
+          <span class="absolute top-5 right-6 text-softPurple text-lg animate-sparkle select-none">✦</span>
+          <span class="absolute bottom-4 left-7 text-softPurple text-base animate-float-reverse select-none">★</span>
+          <span class="absolute bottom-5 right-6 text-pastelPink text-xl animate-float select-none">♡</span>
+
+          <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-gradient-to-tr from-[#FFE1F0] to-[#E7D9FF] border-2 border-[#FFB6D9] flex items-center justify-center shadow-sm animate-float">
+            <svg class="w-8 h-8 text-deepPurple" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z" />
+            </svg>
+          </div>
+
+          <h2 id="music-modal-title" class="font-display text-2xl sm:text-[26px] font-bold text-deepPurple leading-snug mb-2">
+            Would you like to turn on the background music? ♡
+          </h2>
+
+          <p class="font-vn text-sm text-[#75539E] mb-6">
+            Nyalakan musik agar suasana kejutan ulang tahun semakin hangat & manis!
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-3 justify-center">
+            <button id="btn-music-yes" type="button" class="btn-cute btn-primary-pink px-6 py-3.5 text-base w-full sm:w-auto">
+              <span>YES, PLEASE! ♡</span>
+            </button>
+            <button id="btn-music-no" type="button" class="btn-cute btn-secondary-lavender px-6 py-3.5 text-base w-full sm:w-auto">
+              <span>NO, THANK YOU</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========================================================================
+         MAIN PAGE CONTENT (CLEAN TOP WITHOUT NAVIGATION BAR)
+         ======================================================================== -->
+    <main class="relative z-10 max-w-4xl mx-auto px-3.5 sm:px-6 pt-6 sm:pt-12 pb-24 space-y-12 sm:space-y-20">
+
+      <!-- ======================================================================
+           3 & 4. MAIN HERO SECTION (MOBILE-OPTIMIZED, NO FRONT PORTRAIT PHOTO)
+           ====================================================================== -->
+      <section id="home" class="pt-1 sm:pt-2">
+        <div class="vn-window vn-window-purple relative">
+          <!-- MiSide Style Window Top Bar -->
+          <div class="vn-titlebar gap-2">
+            <div class="flex items-center gap-1.5 sm:gap-2 min-w-0">
+              <span class="vn-dot shrink-0"></span>
+              <span class="vn-dot shrink-0"></span>
+              <span class="vn-dot shrink-0"></span>
+              <span class="font-display text-white text-[11px] sm:text-sm tracking-wide ml-0.5 truncate drop-shadow-sm">
+                Birthday_Girl.vn ♡
+              </span>
+            </div>
+            <div class="flex items-center text-white text-[10px] sm:text-xs font-display font-semibold shrink-0">
+              <span class="bg-white/25 px-2.5 py-0.5 rounded-full">★ SPECIAL EVENT ★</span>
+            </div>
+          </div>
+
+          <!-- Centered Hero Content -->
+          <div class="p-5 sm:p-10 lg:p-12 relative overflow-hidden text-center">
+            <!-- Subtle Decorative Corner Glows -->
+            <div class="absolute -top-16 -right-16 w-52 h-52 rounded-full bg-[#FFE1F0]/70 blur-2xl pointer-events-none"></div>
+            <div class="absolute -bottom-16 -left-16 w-56 h-56 rounded-full bg-[#D8E9FF]/80 blur-2xl pointer-events-none"></div>
+
+            <!-- Floating Mini Decorative Accents -->
+            <span class="absolute top-5 left-5 sm:left-10 text-lg sm:text-2xl text-[#FFB6D9] animate-float select-none pointer-events-none">♡</span>
+            <span class="absolute top-6 right-5 sm:right-10 text-lg sm:text-2xl text-[#C9A7FF] animate-sparkle select-none pointer-events-none">✦</span>
+
+            <div class="relative z-10 max-w-2xl mx-auto">
+              <div class="inline-flex items-center gap-1.5 sm:gap-2 px-3.5 sm:px-4 py-1.5 rounded-full bg-gradient-to-r from-[#FFE1F0] to-[#E7D9FF] border-2 border-[#FFB6D9] text-deepPurple font-display text-xs sm:text-sm font-semibold mb-4 shadow-sm">
+                <span class="animate-sparkle">✦</span>
+                <span>Level Up! Today Is All About You</span>
+                <span class="animate-sparkle">✦</span>
+              </div>
+
+              <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.15] mb-3">
+                <span class="block text-gradient-cute drop-shadow-sm">
+                  Happy Birthday!
+                </span>
+                <a
+                  href="https://www.instagram.com/ainul_marifah013/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title="Visit Ainul Ma'rifah's Instagram (@ainul_marifah013)"
+                  class="group inline-flex flex-col sm:flex-row items-center justify-center gap-1.5 sm:gap-2.5 mt-2 text-deepPurple hover:text-[#E85D9E] transition-colors duration-300"
+                >
+                  <span class="underline decoration-wavy decoration-[#FFB6D9] underline-offset-8 group-hover:decoration-[#8051B5]">
+                    Ainul Ma'rifah ♡
+                  </span>
+                  <span class="inline-flex items-center gap-1 text-[11px] sm:text-xs font-vn font-bold px-2.5 py-0.5 sm:py-1 rounded-full bg-[#FFE1F0] text-deepPurple border border-[#FFB6D9] group-hover:bg-[#FFB6D9] group-hover:text-white transition-all">
+                    @ainul_marifah013 ↗
+                  </span>
+                </a>
+              </h1>
+
+              <!-- VN Dialogue Style Message Box -->
+              <div class="mt-5 mb-7 p-4 sm:p-6 rounded-2xl bg-gradient-to-br from-[#FFE1F0]/80 via-white to-[#E7D9FF]/70 border-2 border-[#C9A7FF] shadow-inner">
+                <p class="font-vn text-sm sm:text-lg font-semibold text-[#53337A] leading-relaxed">
+                  "Today is your special day. I hope your day is filled with happiness, laughter, beautiful memories, and endless love."
+                </p>
+              </div>
+
+              <!-- CTA Buttons -->
+              <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
+                <button id="btn-open-surprise" type="button" class="btn-cute btn-primary-pink px-6 sm:px-7 py-3.5 sm:py-4 text-sm sm:text-lg w-full sm:w-auto">
+                  <span>Open Your Surprise ♡</span>
+                </button>
+                <button id="btn-hero-sparkle" type="button" class="btn-cute btn-secondary-lavender px-5 sm:px-6 py-3 sm:py-3.5 text-sm sm:text-base w-full sm:w-auto">
+                  <span>Send Birthday Hearts ✨</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           5. INTERACTIVE PHOTO GALLERY TRIGGER ("Our Little Gallery ♡")
+           Clicking opens the Pink 2-Sided Swipeable Scrapbook Modal!
+           ====================================================================== -->
+      <section id="gallery" class="reveal-section scroll-mt-12">
+        <div
+          id="gallery-section-card"
+          role="button"
+          tabindex="0"
+          aria-label="Open Our Little Gallery pink scrapbook"
+          class="vn-window vn-window-purple max-w-3xl mx-auto cursor-pointer group transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_20px_42px_rgba(128,81,181,0.2)]"
+        >
+          <div class="vn-titlebar gap-2">
+            <div class="flex items-center gap-1.5 sm:gap-2 min-w-0">
+              <span class="vn-dot shrink-0"></span>
+              <span class="vn-dot shrink-0"></span>
+              <span class="vn-dot shrink-0"></span>
+              <span class="font-display text-white text-[11px] sm:text-sm tracking-wide ml-0.5 truncate drop-shadow-sm">
+                Memory_Album // Pink_Scrapbook.book ♡
+              </span>
+            </div>
+            <span class="text-white text-[10px] sm:text-xs font-display font-semibold shrink-0">★ Swipe Book ★</span>
+          </div>
+
+          <div class="p-6 sm:p-11 text-center relative overflow-hidden">
+            <span class="absolute top-6 left-7 text-pastelPink text-xl animate-float select-none pointer-events-none">🎀</span>
+            <span class="absolute bottom-6 right-8 text-softPurple text-xl animate-sparkle select-none pointer-events-none">✦</span>
+
+            <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-gradient-to-tr from-[#FFB6D9] via-[#FF9ECE] to-[#C9A7FF] p-0.5 shadow-md flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+              <div class="w-full h-full rounded-[14px] bg-white flex items-center justify-center text-3xl">
+                📕
+              </div>
+            </div>
+
+            <span class="inline-block px-3.5 py-1 rounded-full bg-[#FFE1F0] text-deepPurple font-display text-xs font-semibold mb-2 border border-[#FFB6D9]">
+              ♡ Captured Moments ♡
+            </span>
+
+            <h2 class="font-display text-2xl sm:text-4xl font-bold text-gradient-cute mb-2.5">
+              Our Little Gallery ♡
+            </h2>
+
+            <p class="font-vn text-sm sm:text-base font-semibold text-[#75539E] max-w-md mx-auto mb-7 leading-relaxed">
+              Every picture holds a tiny piece of our favorite stories together. Buka album buku pink & geser halamannya!
+            </p>
+
+            <button id="btn-open-gallery-book" type="button" class="btn-cute btn-primary-pink px-7 sm:px-8 py-3.5 text-sm sm:text-lg">
+              <span>Buka Album Kenangan ♡</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           6. A SPECIAL BIRTHDAY MESSAGE — BOOK PAGE MODAL TRIGGER SECTION
+           ====================================================================== -->
+      <section id="letter" class="reveal-section scroll-mt-12">
+        <div
+          id="letter-section-card"
+          role="button"
+          tabindex="0"
+          aria-label="Open A Little Message For You diary page"
+          class="vn-window max-w-3xl mx-auto cursor-pointer group transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_20px_42px_rgba(128,81,181,0.2)]"
+        >
+          <div class="vn-titlebar">
+            <div class="flex items-center gap-2">
+              <span class="vn-dot"></span>
+              <span class="vn-dot"></span>
+              <span class="vn-dot"></span>
+              <span class="font-display text-white text-xs sm:text-sm tracking-wide ml-1 drop-shadow-sm">
+                Secret_Diary // 13_DES_2026.page ♡
+              </span>
+            </div>
+            <span class="text-white text-xs font-display font-semibold">★ Click to Open ★</span>
+          </div>
+
+          <div class="p-6 sm:p-11 text-center relative overflow-hidden">
+            <span class="absolute top-6 left-7 text-pastelPink text-xl animate-float select-none pointer-events-none">♡</span>
+            <span class="absolute bottom-6 right-8 text-softPurple text-xl animate-sparkle select-none pointer-events-none">✦</span>
+
+            <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-gradient-to-tr from-[#FFE1F0] to-[#E7D9FF] border-2 border-[#FFB6D9] flex items-center justify-center shadow-sm group-hover:scale-110 transition-transform duration-300">
+              <svg class="w-8 h-8 text-deepPurple" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+              </svg>
+            </div>
+
+            <span class="inline-block px-3.5 py-1 rounded-full bg-[#FFE1F0] text-deepPurple font-display text-xs font-semibold mb-2 border border-[#FFB6D9]">
+              ♡ Personal Diary Page • 13 DES 2026 ♡
+            </span>
+
+            <h2 class="font-display text-2xl sm:text-4xl font-bold text-gradient-cute mb-2.5">
+              A Little Message For You ♡
+            </h2>
+
+            <p class="font-vn text-sm sm:text-base font-semibold text-[#75539E] max-w-md mx-auto mb-7 leading-relaxed">
+              Sebuah catatan kecil yang ditulis khusus di hari ulang tahunmu ke-24. Ketuk untuk membuka halaman buku harian ini!
+            </p>
+
+            <button id="btn-open-letter" type="button" class="btn-cute btn-primary-pink px-7 sm:px-8 py-3.5 text-sm sm:text-lg">
+              <span>A Little Message For You ♡</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           7 & 9. VISUAL NOVEL COMPANION CAMEO (CITLALI / MISIDE INSPIRED) & SURPRISE
+           ====================================================================== -->
+<section class="reveal-section">
+        <div class="vn-window vn-window-purple max-w-3xl mx-auto">
+          <div class="vn-titlebar">
+            <div class="flex items-center gap-2">
+              <span class="vn-dot"></span>
+              <span class="vn-dot"></span>
+              <span class="vn-dot"></span>
+              <span class="font-display text-white text-xs sm:text-sm tracking-wide ml-1 drop-shadow-sm">
+                Companion_Dialogue // AHzizi_Chibi.vn ♡
+              </span>
+            </div>
+            <span class="text-white text-xs font-display font-semibold">★ Interactive VN ★</span>
+          </div>
+
+          <div class="p-5 sm:p-8 flex flex-col sm:flex-row items-center gap-5 sm:gap-7 bg-gradient-to-br from-white via-[#FFF7FB] to-[#F4ECFF]">
+            <!-- Pastel Purple & Pink Cute Boy Companion Illustration -->
+            <button
+              id="companion-avatar-btn"
+              type="button"
+              title="Klik untuk ganti pesan penyemangat!"
+              class="relative shrink-0 w-24 h-24 sm:w-28 sm:h-28 rounded-3xl bg-gradient-to-tr from-[#FFE1F0] via-white to-[#E7D9FF] border-3 border-[#FFB6D9] shadow-md flex items-center justify-center cursor-pointer group focus:outline-none"
+            >
+              <div id="companion-svg-wrap" class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden animate-companion-idle">
+                <svg viewBox="0 0 120 120" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="Cute Pastel Boy Companion Illustration">
+                  <defs>
+                    <linearGradient id="pastelHairGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                      <stop offset="0%" stop-color="#8B5CF6" />
+                      <stop offset="100%" stop-color="#6D3BB8" />
+                    </linearGradient>
+                    <linearGradient id="pastelIrisGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                      <stop offset="0%" stop-color="#4A217A" />
+                      <stop offset="65%" stop-color="#7C4BC9" />
+                      <stop offset="100%" stop-color="#C9A7FF" />
+                    </linearGradient>
+                    <radialGradient id="pastelBlushGrad" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#FF9ECE" stop-opacity="0.62" />
+                      <stop offset="100%" stop-color="#FF9ECE" stop-opacity="0" />
+                    </radialGradient>
+                    <clipPath id="cuteLeftEyeClip">
+                      <path d="M37.5 59.5 C38.5 53.5, 50.5 53.5, 52 59.5 C51.5 64.8, 48.5 66.8, 44.8 66.8 C41 66.8, 38 64.5, 37.5 59.5 Z" />
+                    </clipPath>
+                    <clipPath id="cuteRightEyeClip">
+                      <path d="M82.5 59.5 C81.5 53.5, 69.5 53.5, 68 59.5 C68.5 64.8, 71.5 66.8, 75.2 66.8 C79 66.8, 82 64.5, 82.5 59.5 Z" />
+                    </clipPath>
+                  </defs>
+
+                  <!-- Rambut Belakang di Sekitar Telinga -->
+                  <path d="M28 50 L34 50 L34 62 L29 60 Z M92 50 L86 50 L86 62 L91 60 Z" fill="#5A2E9E" />
+
+                  <!-- Kemeja Soft Pink -->
+                  <path
+                    d="M22 120 L25 103 C26.5 97, 37 93, 50 90 L70 90 C83 93, 93.5 97, 95 103 L98 120 Z"
+                    fill="#FFD8EC"
+                    stroke="#6D438A"
+                    stroke-width="1.6"
+                    stroke-linejoin="round"
+                  />
+                  <!-- Lipatan Bahu & Lengan -->
+                  <path d="M31 104 Q32 112 31 120" stroke="#6D438A" stroke-width="1.3" stroke-linecap="round" fill="none" />
+                  <path d="M89 104 Q88 112 89 120" stroke="#6D438A" stroke-width="1.3" stroke-linecap="round" fill="none" />
+                  <path d="M28 99 Q38 96 47 93.5" stroke="#F5A8CE" stroke-width="1.5" stroke-linecap="round" fill="none" />
+                  <path d="M92 99 Q82 96 73 93.5" stroke="#F5A8CE" stroke-width="1.5" stroke-linecap="round" fill="none" />
+
+                  <!-- Bayangan Kerah -->
+                  <path d="M48 94 L53 106 L60 101.5 L67 106 L72 94 Z" fill="#F4B4D4" opacity="0.7" />
+
+                  <!-- Garis Kancing & Saku Dada -->
+                  <path d="M59 101.5 L59 120" stroke="#6D438A" stroke-width="1.3" stroke-linecap="round" />
+                  <circle cx="60" cy="110" r="1.4" fill="#FFF5FA" stroke="#6D438A" stroke-width="1.1" />
+                  <path d="M69 113.5 H83 V120" stroke="#6D438A" stroke-width="1.3" stroke-linecap="round" fill="none" />
+
+                  <!-- Leher -->
+                  <path
+                    d="M53 81 L53 94 L60 101 L67 94 L67 81 Z"
+                    fill="#FDE2D2"
+                    stroke="#6D438A"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                  <path d="M53 82 Q60 88 67 82 L67 87 Q60 91 53 87 Z" fill="#EBC0AC" />
+
+                  <!-- Kerah Kemeja -->
+                  <path
+                    d="M48 90.5 L53 87 L60 101 L50 105.5 L46.5 95 Z"
+                    fill="#FFF5FA"
+                    stroke="#6D438A"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                  <circle cx="55.5" cy="97.5" r="1.1" fill="#FFB6D9" stroke="#6D438A" stroke-width="1" />
+                  <path
+                    d="M72 90.5 L67 87 L60 101 L70 105.5 L73.5 95 Z"
+                    fill="#FFF5FA"
+                    stroke="#6D438A"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+
+                  <!-- Telinga -->
+                  <path
+                    d="M33 56.5 C28 55.5, 26 59.5, 27.5 65 C28.5 69, 31.5 70.5, 34.5 69.5"
+                    fill="#FDE2D2"
+                    stroke="#6D438A"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  />
+                  <path d="M32 60 C29.8 60.5, 29.5 64.5, 32 67" stroke="#D49B87" stroke-width="1.2" stroke-linecap="round" fill="none" />
+
+                  <path
+                    d="M87 56.5 C92 55.5, 94 59.5, 92.5 65 C91.5 69, 88.5 70.5, 85.5 69.5"
+                    fill="#FDE2D2"
+                    stroke="#6D438A"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  />
+                  <path d="M88 60 C90.2 60.5, 90.5 64.5, 88 67" stroke="#D49B87" stroke-width="1.2" stroke-linecap="round" fill="none" />
+
+                  <!-- Bentuk Wajah Chibi Bulat Imut -->
+                  <path
+                    d="M33 48 C33 25, 87 25, 87 48 C87 58, 86.5 65, 84 71 C80.5 79.5, 70 84.5, 60 84.5 C50 84.5, 39.5 79.5, 36 71 C33.5 65, 33 58, 33 48 Z"
+                    fill="#FDE2D2"
+                    stroke="#6D438A"
+                    stroke-width="1.7"
+                  />
+
+                  <!-- Alis Ramah -->
+                  <path d="M38.5 50.5 Q44.5 47.5 51 50" stroke="#4F2B7A" stroke-width="2.3" stroke-linecap="round" fill="none" />
+                  <path d="M81.5 50.5 Q75.5 47.5 69 50" stroke="#4F2B7A" stroke-width="2.3" stroke-linecap="round" fill="none" />
+
+                  <!-- Mata Kiri Bulat Besar Ungu Berkilau -->
+                  <g class="companion-eye">
+                    <path
+                      d="M37.5 59.5 C38.5 53.5, 50.5 53.5, 52 59.5 C51.5 64.8, 48.5 66.8, 44.8 66.8 C41 66.8, 38 64.5, 37.5 59.5 Z"
+                      fill="#FFFFFF"
+                    />
+                    <g clip-path="url(#cuteLeftEyeClip)">
+                      <circle cx="45.2" cy="60.2" r="5.6" fill="url(#pastelIrisGrad)" />
+                      <ellipse cx="45.2" cy="63.6" rx="3.8" ry="2.1" fill="#D5B8FF" opacity="0.9" />
+                      <circle cx="45.2" cy="60" r="2.5" fill="#2E1252" />
+                      <circle cx="42.8" cy="57.8" r="2.0" fill="#FFFFFF" />
+                      <circle cx="47.4" cy="62.4" r="0.85" fill="#FFFFFF" />
+                    </g>
+                    <path
+                      d="M36.8 60 C38.2 52.8, 50.8 52.8, 52.5 59.8 C51.2 56.2, 48.2 54.6, 44.8 54.6 C41.2 54.6, 38.4 56.4, 36.8 60 Z"
+                      fill="#452170"
+                    />
+                    <path d="M40.5 66.5 Q45 67.6 49.2 66.3" stroke="#6D438A" stroke-width="1" stroke-linecap="round" fill="none" />
+                  </g>
+
+                  <!-- Mata Kanan Bulat Besar Ungu Berkilau -->
+                  <g class="companion-eye">
+                    <path
+                      d="M82.5 59.5 C81.5 53.5, 69.5 53.5, 68 59.5 C68.5 64.8, 71.5 66.8, 75.2 66.8 C79 66.8, 82 64.5, 82.5 59.5 Z"
+                      fill="#FFFFFF"
+                    />
+                    <g clip-path="url(#cuteRightEyeClip)">
+                      <circle cx="74.8" cy="60.2" r="5.6" fill="url(#pastelIrisGrad)" />
+                      <ellipse cx="74.8" cy="63.6" rx="3.8" ry="2.1" fill="#D5B8FF" opacity="0.9" />
+                      <circle cx="74.8" cy="60" r="2.5" fill="#2E1252" />
+                      <circle cx="72.4" cy="57.8" r="2.0" fill="#FFFFFF" />
+                      <circle cx="77.0" cy="62.4" r="0.85" fill="#FFFFFF" />
+                    </g>
+                    <path
+                      d="M83.2 60 C81.8 52.8, 69.2 52.8, 67.5 59.8 C68.8 56.2, 71.8 54.6, 75.2 54.6 C78.8 54.6, 81.6 56.4, 83.2 60 Z"
+                      fill="#452170"
+                    />
+                    <path d="M79.5 66.5 Q75 67.6 70.8 66.3" stroke="#6D438A" stroke-width="1" stroke-linecap="round" fill="none" />
+                  </g>
+
+                  <!-- Rona Pipi Lembut -->
+                  <ellipse cx="40.5" cy="68.5" rx="5.5" ry="3.2" fill="url(#pastelBlushGrad)" />
+                  <ellipse cx="79.5" cy="68.5" rx="5.5" ry="3.2" fill="url(#pastelBlushGrad)" />
+
+                  <!-- Hidung Mungil & Senyum Manis -->
+                  <path d="M59.8 66 L59.8 67.4" stroke="#A66D5E" stroke-width="1.4" stroke-linecap="round" />
+                  <path d="M55 73.5 Q60 76.8 65 73.5" stroke="#6D438A" stroke-width="1.7" stroke-linecap="round" fill="none" />
+
+                  <!-- Rambut Belah Tengah Ungu Pastel -->
+                  <path
+                    d="M65 13
+                       C54 9.5, 40 13, 31.5 21.5
+                       L24.5 23.5
+                       C27 25, 29.5 25, 31 24.5
+                       C23.5 32.5, 22 44, 24 53.5
+                       L25.5 49
+                       C26.2 53, 27.8 56.5, 29.5 58.5
+                       L30.2 51
+                       L33.5 55.5
+                       L34.5 48
+                       C38.5 48.2, 43 46, 47 41.5
+                       L43.5 46.8
+                       C50.5 43.2, 54 35.5, 55.5 27.5
+                       Q58.5 24.5 60.5 28
+                       Q62.5 24.5 65.5 27.5
+                       C67 35.5, 70.5 43.2, 77 46.8
+                       L73.5 41.5
+                       C77.5 46, 82 48.2, 85.5 48
+                       L86.5 55.5
+                       L89.8 51
+                       L90.5 58.5
+                       C92.2 56.5, 93.8 53, 94.5 49
+                       L96 53.5
+                       C98 44, 96.5 32.5, 89 24.5
+                       C82.5 16.5, 73 12.5, 65 13 Z"
+                    fill="url(#pastelHairGrad)"
+                    stroke="#4A217A"
+                    stroke-width="1.6"
+                    stroke-linejoin="round"
+                  />
+
+                  <!-- Detail Garis Helai & Kilau Rambut Lavender -->
+                  <path d="M60.5 28 C59.8 22, 62 16.5, 65 13" stroke="#4A217A" stroke-width="1.3" stroke-linecap="round" fill="none" />
+                  <path d="M51.5 28.5 C49.5 35.5, 46.5 41.5, 43.5 46.8" stroke="#4A217A" stroke-width="1.2" stroke-linecap="round" fill="none" />
+                  <path d="M69 28.5 C71 35.5, 74 41.5, 77 46.8" stroke="#4A217A" stroke-width="1.2" stroke-linecap="round" fill="none" />
+
+                  <path d="M33 32 Q35 28.5 37.5 31 Q39.5 28 41.5 30.8 L40.5 34 Q38.5 32.2 36.5 34.5 Q34.5 32.5 32.5 34.8 Z" fill="#DFC7FF" opacity="0.75" />
+                  <path d="M43.5 33 Q46 30 48.5 32 Q50 30 51.5 32 L50.5 34.8 Q48.5 33.4 46.5 35.2 Q44.8 33.8 43 35.5 Z" fill="#EFE3FF" opacity="0.8" />
+                  <path d="M71.5 32 Q73.5 29.5 75.5 31.5 Q77.5 29.5 79.5 32 L78.5 34.8 Q76.5 33 74.5 35 Q72.8 33.4 70.8 35.2 Z" fill="#EFE3FF" opacity="0.8" />
+                  <path d="M82 30.5 Q84.5 27.5 87 30.2 Q89 28.2 90.5 31.2 L89 34.5 Q87 32.5 85 34.5 Q83.2 32.5 81.2 34.2 Z" fill="#DFC7FF" opacity="0.75" />
+                </svg>
+              </div>
+              <span class="absolute -bottom-2 px-2.5 py-0.5 rounded-full bg-deepPurple text-white font-display text-[10px] font-bold shadow-sm">
+                Tap Me! ♡
+              </span>
+            </button>
+
+            <!-- Typewriter Visual Novel Dialogue Box -->
+            <div class="flex-1 w-full text-center sm:text-left">
+              <div class="flex items-center justify-center sm:justify-between gap-2 mb-2">
+                <span class="px-3 py-0.5 rounded-full bg-[#FFE1F0] border border-[#FFB6D9] font-display text-xs font-bold text-deepPurple">
+                  AHzizi Chibi • Guide
+                </span>
+                <span class="font-vn text-xs font-bold text-[#9C6ADE]">
+                  Klik karakter untuk dialog baru ✦
+                </span>
+              </div>
+
+              <div class="min-h-[76px] p-4 rounded-2xl bg-white border-2 border-[#E7D9FF] shadow-inner flex items-center justify-center sm:justify-start">
+                <p class="font-vn text-sm sm:text-base font-bold text-[#53337A] leading-relaxed">
+                  <span id="vn-typewriter-text">Hei! Ada seseorang yang sangat spesial sedang berulang tahun ke-24 hari ini! ♡</span><span class="vn-cursor">▼</span>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           8. INTERACTIVE BIRTHDAY CAKE — 24TH BIRTHDAY CELEBRATION
+           ====================================================================== -->
+      <section id="cake" class="reveal-section scroll-mt-12">
+        <div class="vn-window max-w-3xl mx-auto">
+          <div class="vn-titlebar">
+            <div class="flex items-center gap-2">
+              <span class="vn-dot"></span>
+              <span class="vn-dot"></span>
+              <span class="vn-dot"></span>
+              <span class="font-display text-white text-xs sm:text-sm tracking-wide ml-1 drop-shadow-sm">
+                Birthday_Cake_24th.scene ♡
+              </span>
+            </div>
+            <span class="text-white text-xs font-display font-semibold">★ Make A Wish ★</span>
+          </div>
+
+          <div class="p-6 sm:p-10 text-center relative overflow-hidden">
+            <div class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-[#FFE1F0] border border-[#FFB6D9] text-deepPurple font-display text-xs font-semibold mb-2">
+              <span>🎂</span>
+              <span>Special 24th Birthday Wish</span>
+              <span>🎂</span>
+            </div>
+
+            <h2 class="font-display text-2xl sm:text-4xl font-bold text-gradient-cute mb-2">
+              Selamat Ulang Tahun ke-24, Ainul! ♡
+            </h2>
+
+            <p class="font-vn text-sm sm:text-base font-semibold text-[#75539E] max-w-lg mx-auto mb-6 leading-relaxed">
+              24 tahun perjalanan, dan masih banyak cerita indah yang menantimu. Semoga semua impianmu semakin dekat menjadi kenyataan.
+            </p>
+
+            <!-- Prominent Floating "24" Cake Topper Above the Cake -->
+            <div class="relative max-w-xs mx-auto pt-1 pb-2 select-none">
+              <div id="topper-24-badge" class="topper-24-wrapper relative inline-flex items-center justify-center mb-1">
+                <span class="absolute -left-7 top-1 text-lg text-[#FFB6D9] animate-sparkle">✦</span>
+                <span class="absolute -right-7 top-2 text-lg text-[#C9A7FF] animate-sparkle">✦</span>
+                <span class="absolute -top-3 left-1/2 -translate-x-1/2 text-sm text-[#E85D9E] animate-float">♡</span>
+                <div class="px-5 py-1 rounded-3xl bg-white/85 border-2 border-[#FFB6D9] shadow-md">
+                  <span class="topper-24-text text-5xl sm:text-6xl tracking-wider leading-none block">
+                    24
+                  </span>
+                </div>
+              </div>
+
+              <!-- Pastel Two-Tier Birthday Cake SVG Illustration -->
+              <div id="cake-wrapper" class="transition-transform">
+                <svg
+                  id="birthday-cake-svg"
+                  viewBox="0 0 320 235"
+                  class="w-full h-auto drop-shadow-[0_14px_24px_rgba(128,81,181,0.2)]"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-label="Pastel 24th Birthday Cake with Glowing Candles"
+                >
+                  <defs>
+                    <linearGradient id="cakePlateGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#E7D9FF" />
+                      <stop offset="50%" stop-color="#FFFFFF" />
+                      <stop offset="100%" stop-color="#FFE1F0" />
+                    </linearGradient>
+                    <linearGradient id="bottomTierGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                      <stop offset="0%" stop-color="#FFB6D9" />
+                      <stop offset="100%" stop-color="#FF97C8" />
+                    </linearGradient>
+                    <linearGradient id="topTierGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                      <stop offset="0%" stop-color="#D9BFFF" />
+                      <stop offset="100%" stop-color="#C9A7FF" />
+                    </linearGradient>
+                    <radialGradient id="flameGlow" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#FFF9C4" />
+                      <stop offset="55%" stop-color="#FFD54F" />
+                      <stop offset="100%" stop-color="#FF8A65" stop-opacity="0" />
+                    </radialGradient>
+                  </defs>
+
+                  <!-- Cake Plate -->
+                  <ellipse cx="160" cy="212" rx="132" ry="16" fill="url(#cakePlateGrad)" stroke="#C9A7FF" stroke-width="2.5" />
+                  <ellipse cx="160" cy="208" rx="112" ry="10" fill="#FFF5FA" />
+
+                  <!-- Bottom Tier -->
+                  <rect x="64" y="138" width="192" height="66" rx="18" fill="url(#bottomTierGrad)" stroke="#FFFFFF" stroke-width="2.5" />
+                  <!-- Bottom Tier Cream Drips -->
+                  <path
+                    d="M66 146 Q80 165 94 148 Q108 170 122 148 Q138 166 154 148 Q170 172 186 148 Q202 166 218 148 Q234 166 254 146 L254 138 Q254 132 246 132 L74 132 Q66 132 66 138 Z"
+                    fill="#FFFFFF"
+                  />
+                  <!-- Bottom Tier Ribbon & Heart Decorations -->
+                  <path d="M160 170 C155 163, 145 166, 145 174 C145 181, 160 190, 160 190 C160 190, 175 181, 175 174 C175 166, 165 163, 160 170 Z" fill="#FFFFFF" />
+                  <circle cx="104" cy="176" r="5" fill="#E7D9FF" />
+                  <circle cx="216" cy="176" r="5" fill="#E7D9FF" />
+                  <circle cx="82" cy="174" r="3.5" fill="#FFF0F7" />
+                  <circle cx="238" cy="174" r="3.5" fill="#FFF0F7" />
+
+                  <!-- Top Tier -->
+                  <rect x="96" y="82" width="128" height="54" rx="15" fill="url(#topTierGrad)" stroke="#FFFFFF" stroke-width="2.5" />
+                  <!-- Top Tier Cream Drips -->
+                  <path
+                    d="M98 90 Q110 106 122 92 Q134 110 146 92 Q160 108 174 92 Q188 110 200 92 Q212 106 222 90 L222 82 Q222 76 214 76 L106 76 Q98 76 98 82 Z"
+                    fill="#FFF7FB"
+                  />
+                  <!-- Top Tier Mini Stars & Hearts -->
+                  <circle cx="122" cy="116" r="4" fill="#FFB6D9" />
+                  <circle cx="160" cy="118" r="4.5" fill="#FFFFFF" />
+                  <circle cx="198" cy="116" r="4" fill="#FFB6D9" />
+
+                  <!-- Candle 1 (Left) -->
+                  <g class="cake-candle">
+                    <rect x="122" y="46" width="10" height="32" rx="5" fill="#FFFFFF" stroke="#FFB6D9" stroke-width="2" />
+                    <path d="M122 54 L132 58 M122 64 L132 68" stroke="#FFB6D9" stroke-width="2.5" />
+                    <circle class="candle-smoke" cx="127" cy="36" r="4" fill="#D9C4F5" />
+                    <g class="candle-flame">
+                      <circle cx="127" cy="34" r="12" fill="url(#flameGlow)" />
+                      <path d="M127 22 C132 29, 133 36, 127 41 C121 36, 122 29, 127 22 Z" fill="#FF9E40" />
+                      <path d="M127 27 C129.5 31, 130 35, 127 38 C124 35, 124.5 31, 127 27 Z" fill="#FFF9C4" />
+                    </g>
+                  </g>
+
+                  <!-- Candle 2 (Center) -->
+                  <g class="cake-candle">
+                    <rect x="155" y="40" width="10" height="38" rx="5" fill="#FFE1F0" stroke="#C9A7FF" stroke-width="2" />
+                    <path d="M155 49 L165 53 M155 59 L165 63 M155 69 L165 73" stroke="#C9A7FF" stroke-width="2.5" />
+                    <circle class="candle-smoke" cx="160" cy="30" r="4" fill="#D9C4F5" />
+                    <g class="candle-flame">
+                      <circle cx="160" cy="28" r="13" fill="url(#flameGlow)" />
+                      <path d="M160 15 C165 22, 166 30, 160 35 C154 30, 155 22, 160 15 Z" fill="#FF9E40" />
+                      <path d="M160 20 C162.5 24, 163 29, 160 32 C157 29, 157.5 24, 160 20 Z" fill="#FFF9C4" />
+                    </g>
+                  </g>
+
+                  <!-- Candle 3 (Right) -->
+                  <g class="cake-candle">
+                    <rect x="188" y="46" width="10" height="32" rx="5" fill="#FFFFFF" stroke="#FFB6D9" stroke-width="2" />
+                    <path d="M188 54 L198 58 M188 64 L198 68" stroke="#FFB6D9" stroke-width="2.5" />
+                    <circle class="candle-smoke" cx="193" cy="36" r="4" fill="#D9C4F5" />
+                    <g class="candle-flame">
+                      <circle cx="193" cy="34" r="12" fill="url(#flameGlow)" />
+                      <path d="M193 22 C198 29, 199 36, 193 41 C187 36, 188 29, 193 22 Z" fill="#FF9E40" />
+                      <path d="M193 27 C195.5 31, 196 35, 193 38 C190 35, 190.5 31, 193 27 Z" fill="#FFF9C4" />
+                    </g>
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <!-- Interactive Cake Buttons ("Tiup Lilinnya! ♡" & "Rayakan Lagi! ♡") -->
+            <div class="mt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
+              <button id="btn-blow-candles" type="button" class="btn-cute btn-primary-pink px-8 py-3.5 text-base sm:text-lg w-full sm:w-auto">
+                <span>Tiup Lilinnya! ♡</span>
+              </button>
+              <button id="btn-replay-cake" type="button" class="btn-cute btn-secondary-lavender px-7 py-3.5 text-base w-full sm:w-auto">
+                <span>Rayakan Lagi! ♡</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           9. EXTRA INTERACTIVE SURPRISE SECTION ("One More Surprise ♡")
+           ====================================================================== -->
+      <section class="reveal-section text-center">
+        <div class="inline-block p-6 sm:p-8 rounded-3xl bg-white/85 backdrop-blur-md border-2 border-[#C9A7FF] shadow-lg max-w-lg w-full">
+          <p class="font-display text-lg sm:text-xl font-bold text-deepPurple mb-1">
+            Masih ingin kejutan manis lainnya? ✨
+          </p>
+          <p class="font-vn text-sm text-[#75539E] mb-5">
+            Ketuk tombol di bawah untuk membuka pesan ulang tahun acak spesial untukmu!
+          </p>
+          <button id="btn-more-surprise" type="button" class="btn-cute btn-primary-pink px-7 py-3.5 text-base">
+            <span>One More Surprise ♡</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           11. FOOTER (EXACT TEXT & CLICKABLE GITHUB LINK)
+           ====================================================================== -->
+      <footer class="pt-4 pb-8 text-center">
+        <a
+          href="https://github.com/AHzizi"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center px-6 py-3 rounded-full bg-white/90 hover:bg-white border-2 border-[#FFB6D9] hover:border-[#8051B5] font-display text-sm sm:text-base font-bold text-deepPurple hover:text-[#E85D9E] shadow-md transition-all duration-300 hover:-translate-y-0.5"
+        >
+          Made With Love 💗 From AHzizi
+        </a>
+      </footer>
+    </main>
+
+    <!-- ========================================================================
+         FLOATING BOTTOM-RIGHT CONTROLS ONLY (Music Toggle & Back to Top)
+         Bottom-left corner remains 100% clean, empty, and uncluttered.
+         ======================================================================== -->
+    <div class="fixed bottom-4 right-4 z-40 flex flex-col items-end gap-2.5">
+      <button
+        id="btn-back-to-top"
+        type="button"
+        aria-label="Kembali ke atas"
+        title="Kembali ke Atas"
+        class="hidden w-11 h-11 rounded-full bg-white/95 border-2 border-[#C9A7FF] text-deepPurple shadow-lg items-center justify-center hover:bg-[#FFE1F0] hover:scale-110 transition-all cursor-pointer"
+      >
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+        </svg>
+      </button>
+
+      <button
+        id="floating-music-btn"
+        type="button"
+        aria-label="Putar atau jeda musik latar"
+        title="Putar / Jeda Musik"
+        class="hidden items-center gap-2 px-4 py-2.5 rounded-full bg-white/95 border-2 border-[#FFB6D9] text-deepPurple font-display text-xs sm:text-sm font-bold shadow-lg hover:bg-[#FFE1F0] hover:scale-105 transition-all cursor-pointer"
+      >
+        <span id="music-icon" class="text-base leading-none">♪</span>
+        <span id="music-status-label">Music Off</span>
+      </button>
+    </div>
+
+    <!-- ========================================================================
+         5B. PINK 2-SIDED SWIPEABLE SCRAPBOOK GALLERY MODAL
+         ======================================================================== -->
+    <div
+      id="gallery-book-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="gallery-book-title"
+      class="pink-book-overlay fixed inset-0 z-50 hidden items-center justify-center p-2.5 sm:p-5 bg-[#53337A]/60 backdrop-blur-md"
+    >
+      <div class="pink-book-cover w-full max-w-4xl p-2.5 sm:p-4 relative">
+        <!-- Book Top Bar (Header + Close Button) -->
+        <div class="flex items-center justify-between px-2 sm:px-3 pb-2.5 text-white">
+          <div class="flex items-center gap-2 min-w-0">
+            <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-white text-[#E85D9E] font-display text-sm font-bold shadow-sm shrink-0">
+              ♡
+            </span>
+            <h3 id="gallery-book-title" class="font-display text-sm sm:text-lg font-bold tracking-wide truncate drop-shadow-sm">
+              Our Little Gallery — Pink Scrapbook
+            </h3>
+          </div>
+
+          <div class="flex items-center gap-2 shrink-0">
+            <span id="book-spread-indicator" class="px-2.5 py-0.5 rounded-full bg-white/30 backdrop-blur-sm font-display text-[11px] sm:text-xs font-bold">
+              Hal. 1-2 / 6
+            </span>
+            <button
+              id="gallery-book-close"
+              type="button"
+              aria-label="Tutup album foto"
+              class="w-8 h-8 rounded-full bg-white text-deepPurple font-display font-bold text-base flex items-center justify-center shadow-sm hover:bg-[#FFE1F0] hover:scale-105 transition-all cursor-pointer"
+            >
+              ✕
+            </button>
+          </div>
+        </div>
+
+        <!-- Open 2-Page Pink Book Spread (Swipe Left/Right Enabled) -->
+        <div id="pink-book-spread" class="pink-book-spread grid grid-cols-2 overflow-hidden">
+          <!-- Realistic Center Spine Divider -->
+          <div class="pink-book-spine" aria-hidden="true"></div>
+
+          <!-- Dynamic 3D Turning Leaf Container -->
+          <div id="book-leaf-layer" class="absolute inset-0 pointer-events-none z-20" aria-hidden="true"></div>
+
+          <!-- LEFT PAGE (Sisi Kiri - Photo 1 of Spread) -->
+          <div id="book-left-page" class="pink-book-page-left p-2.5 sm:p-6 flex flex-col justify-between min-h-[290px] sm:min-h-[410px]">
+            <div class="flex items-center justify-between mb-1.5 sm:mb-2">
+              <span id="book-left-tag" class="px-2 py-0.5 rounded-full bg-[#FFE1F0] border border-[#FFB6D9] font-display text-[10px] sm:text-xs font-bold text-deepPurple">
+                MEM_01
+              </span>
+              <span class="font-diary text-[10px] sm:text-xs font-bold text-[#B67BC9]">♡</span>
+            </div>
+
+            <!-- Scrapbook Photo Card with Corner Ribbon/Pin SVG -->
+            <div class="relative mx-auto w-full max-w-[270px] bg-white p-1.5 sm:p-2.5 rounded-2xl border-2 border-[#FFB6D9] shadow-[0_8px_18px_rgba(232,93,158,0.16)] -rotate-1 transition-transform duration-300 hover:rotate-0">
+              <!-- Corner Ribbon / Safety Pin SVG Decoration -->
+              <div id="book-left-ornament" class="absolute -top-3.5 -left-3 sm:-top-4 sm:-left-3.5 z-20 w-8 h-8 sm:w-10 sm:h-10 drop-shadow-sm pointer-events-none"></div>
+
+              <div class="rounded-xl overflow-hidden aspect-square bg-[#FFE1F0] border border-[#E7D9FF]">
+                <img
+                  id="book-left-img"
+                  src=""
+                  alt="Kenangan Kiri"
+                  class="w-full h-full object-cover object-center"
+                />
+              </div>
+
+              <p id="book-left-caption" class="mt-2 sm:mt-2.5 px-0.5 font-vn text-[11px] sm:text-sm font-bold text-[#53337A] text-center leading-snug line-clamp-3">
+                Caption 1
+              </p>
+            </div>
+
+            <div class="mt-2 text-left">
+              <span id="book-left-pagenum" class="font-diary text-[10px] sm:text-xs font-bold text-[#9C6ADE]">
+                Halaman 1
+              </span>
+            </div>
+          </div>
+
+          <!-- RIGHT PAGE (Sisi Kanan - Photo 2 of Spread) -->
+          <div id="book-right-page" class="pink-book-page-right p-2.5 sm:p-6 flex flex-col justify-between min-h-[290px] sm:min-h-[410px]">
+            <div class="flex items-center justify-between mb-1.5 sm:mb-2">
+              <span class="font-diary text-[10px] sm:text-xs font-bold text-[#B67BC9]">✦</span>
+              <span id="book-right-tag" class="px-2 py-0.5 rounded-full bg-[#E7D9FF] border border-[#C9A7FF] font-display text-[10px] sm:text-xs font-bold text-deepPurple">
+                MEM_02
+              </span>
+            </div>
+
+            <!-- Scrapbook Photo Card with Corner Ribbon/Pin SVG -->
+            <div class="relative mx-auto w-full max-w-[270px] bg-white p-1.5 sm:p-2.5 rounded-2xl border-2 border-[#C9A7FF] shadow-[0_8px_18px_rgba(128,81,181,0.16)] rotate-1 transition-transform duration-300 hover:rotate-0">
+              <!-- Corner Safety Pin / Ribbon SVG Decoration -->
+              <div id="book-right-ornament" class="absolute -top-3.5 -right-3 sm:-top-4 sm:-right-3.5 z-20 w-8 h-8 sm:w-10 sm:h-10 drop-shadow-sm pointer-events-none"></div>
+
+              <div class="rounded-xl overflow-hidden aspect-square bg-[#FFE1F0] border border-[#E7D9FF]">
+                <img
+                  id="book-right-img"
+                  src=""
+                  alt="Kenangan Kanan"
+                  class="w-full h-full object-cover object-center"
+                />
+              </div>
+
+              <p id="book-right-caption" class="mt-2 sm:mt-2.5 px-0.5 font-vn text-[11px] sm:text-sm font-bold text-[#53337A] text-center leading-snug line-clamp-3">
+                Caption 2
+              </p>
+            </div>
+
+            <div class="mt-2 text-right">
+              <span id="book-right-pagenum" class="font-diary text-[10px] sm:text-xs font-bold text-[#9C6ADE]">
+                Halaman 2
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Book Controls (Prev / Swipe Hint / Next) -->
+        <div class="mt-2.5 sm:mt-3.5 px-1 flex items-center justify-between gap-2">
+          <button
+            id="book-btn-prev"
+            type="button"
+            class="btn-cute bg-white text-deepPurple border-2 border-[#FFE1F0] px-3.5 sm:px-5 py-2 text-xs sm:text-sm shadow-sm"
+          >
+            ← Sebelumnya
+          </button>
+
+          <span class="font-vn text-[11px] sm:text-xs font-bold text-white text-center drop-shadow-sm">
+            ‹ Geser / Swipe Halaman ›
+          </span>
+
+          <button
+            id="book-btn-next"
+            type="button"
+            class="btn-cute bg-white text-[#E85D9E] border-2 border-[#FFE1F0] px-3.5 sm:px-5 py-2 text-xs sm:text-sm shadow-sm"
+          >
+            Berikutnya →
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========================================================================
+         6B. ROMANTIC DIARY / BOOK-PAGE BIRTHDAY LETTER MODAL ("13 DES 2026")
+         ======================================================================== -->
+    <div
+      id="book-letter-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="diary-letter-heading"
+      class="diary-modal-overlay fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-[#8051B5]/40 backdrop-blur-md"
+    >
+      <div class="diary-book-page relative w-full max-w-2xl max-h-[88vh] flex flex-col overflow-hidden">
+        <!-- Top Header Row: Decorative Sparkles + Fixed Date "13 DES 2026" + Close Button (×) -->
+        <div class="flex items-center justify-between pl-14 sm:pl-16 pr-4 sm:pr-6 pt-4 sm:pt-5 pb-2 shrink-0">
+          <div class="flex items-center gap-1.5 text-[#E85D9E] text-sm select-none">
+            <span class="animate-sparkle">✦</span>
+            <span class="font-display text-xs font-semibold text-[#9C6ADE] tracking-wide">
+              Untuk Ainul ♡
+            </span>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <!-- Exact Fixed Date Display: "13 DES 2026" -->
+            <span class="font-diary text-lg sm:text-xl font-bold tracking-widest text-[#9C6ADE] select-none">
+              13 DES 2026
+            </span>
+
+            <button
+              id="book-letter-close"
+              type="button"
+              aria-label="Tutup surat ulang tahun"
+              class="w-8 h-8 rounded-full bg-[#FFE1F0] hover:bg-[#FFB6D9] text-deepPurple hover:text-white border border-[#FFB6D9] font-display font-bold text-lg flex items-center justify-center transition-all duration-200 cursor-pointer shadow-sm"
+            >
+              ×
+            </button>
+          </div>
+        </div>
+
+        <!-- Scrollable Ruled Diary Paper Body -->
+        <div
+          id="diary-letter-scroll"
+          class="overflow-y-auto pl-14 sm:pl-16 pr-5 sm:pr-9 pt-1 pb-8 space-y-4 font-diary text-[21px] sm:text-[24px] text-[#5B377E]"
+        >
+          <p id="diary-letter-heading" class="diary-line-text diary-paragraph-reveal font-bold text-[#6D4199]" style="transition-delay: 80ms;">
+            Untuk Ainul Ma'rifah, seseorang yang istimewa.
+          </p>
+
+          <p class="diary-line-text diary-paragraph-reveal font-bold text-[24px] sm:text-[28px] text-[#E85D9E]" style="transition-delay: 150ms;">
+            Selamat ulang tahun, ya! ♡
+          </p>
+
+          <p class="diary-line-text diary-paragraph-reveal" style="transition-delay: 220ms;">
+            Terima kasih sudah menjadi bagian dari cerita hidupku dan menghadirkan begitu banyak kenangan indah.
+          </p>
+
+          <p class="diary-line-text diary-paragraph-reveal" style="transition-delay: 290ms;">
+            Di hari spesialmu ini, aku berharap semoga kamu selalu diberikan kebahagiaan, kesehatan, kemudahan dalam setiap urusan, dan kekuatan untuk meraih semua impianmu.
+          </p>
+
+          <p class="diary-line-text diary-paragraph-reveal" style="transition-delay: 360ms;">
+            Semoga setiap hal baik selalu menemukan jalannya untuk datang kepadamu. Jangan pernah berhenti tersenyum, jangan takut mengejar apa yang kamu impikan, dan tetaplah menjadi dirimu sendiri.
+          </p>
+
+          <p class="diary-line-text diary-paragraph-reveal" style="transition-delay: 430ms;">
+            Aku berharap masih ada banyak cerita indah yang bisa kita tulis bersama di hari-hari mendatang.
+          </p>
+
+          <p class="diary-line-text diary-paragraph-reveal font-bold text-[#6D4199]" style="transition-delay: 500ms;">
+            Sekali lagi, selamat ulang tahun, Ainul.
+          </p>
+
+          <p class="diary-line-text diary-paragraph-reveal font-bold text-[#E85D9E]" style="transition-delay: 570ms;">
+            Dari Miftakul Azizi. ♡
+          </p>
+        </div>
+
+        <span class="absolute bottom-3 left-4 text-[#FFB6D9] text-base select-none pointer-events-none">♡</span>
+        <span class="absolute bottom-3 right-5 text-[#C9A7FF] text-base select-none pointer-events-none">✦</span>
+      </div>
+    </div>
+
+    <!-- ========================================================================
+         MISIDE NOTIFICATION POP-UP MODAL (Cake Wish & One More Surprise)
+         ======================================================================== -->
+    <div
+      id="surprise-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="surprise-modal-title"
+      class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-[#8051B5]/40 backdrop-blur-md"
+    >
+      <div id="surprise-modal-card" class="vn-window max-w-md w-full animate-pop-enter">
+        <div class="vn-titlebar">
+          <div class="flex items-center gap-2">
+            <span class="vn-dot"></span>
+            <span class="vn-dot"></span>
+            <span class="vn-dot"></span>
+            <span id="surprise-modal-window-tag" class="font-display text-white text-xs sm:text-sm tracking-wide ml-1 drop-shadow-sm">
+              Birthday_Notification.vn ♡
+            </span>
+          </div>
+          <button
+            id="surprise-close"
+            type="button"
+            aria-label="Tutup notifikasi"
+            class="w-7 h-7 rounded-full bg-white text-deepPurple font-display font-bold text-sm flex items-center justify-center hover:bg-[#FFE1F0] transition-colors cursor-pointer"
+          >
+            ✕
+          </button>
+        </div>
+
+        <div class="p-6 sm:p-8 text-center relative">
+          <span class="absolute top-3 left-5 text-pastelPink text-lg animate-sparkle">✦</span>
+          <span class="absolute top-3 right-5 text-softPurple text-lg animate-float">♡</span>
+
+          <div id="surprise-emoji" class="w-16 h-16 mx-auto mb-3 rounded-2xl bg-gradient-to-tr from-[#FFE1F0] to-[#E7D9FF] border-2 border-[#FFB6D9] flex items-center justify-center text-3xl shadow-sm animate-float">
+            🎂
+          </div>
+
+          <h3 id="surprise-modal-title" class="font-display text-xl sm:text-2xl font-bold text-deepPurple mb-2 leading-snug">
+            Yeay! Selamat ulang tahun ke-24, Ainul! ♡
+          </h3>
+
+          <p id="surprise-text" class="font-vn text-sm sm:text-base font-semibold text-[#53337A] leading-relaxed mb-6">
+            Semoga semua harapan dan impian indahmu menjadi kenyataan!
+          </p>
+
+          <button id="surprise-ok-btn" type="button" class="btn-cute btn-primary-pink px-7 py-3 text-sm sm:text-base">
+            <span>Terima Kasih! ♡</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========================================================================
+         JAVASCRIPT INTERACTIVITY, ANIMATIONS & EASY CUSTOMIZATION CONFIG
+         ======================================================================== -->
+    <script>
+      /**
+       * ========================================================================
+       * EASY CUSTOMIZATION CONFIGURATION
+       * Ganti sumber foto (/public/images/...), musik (/public/music/birthday.mp3),
+       * caption galeri, dialog karakter, dan pesan kejutan di bawah ini!
+       * ========================================================================
+       */
+      const BIRTHDAY_CONFIG = {
+        musicSrc: "/music/love.mp3",
+
+        // Ganti foto-foto galeri (/images/photo-1.jpg s/d /images/photo-6.jpg) & caption-nya
+        galleryPhotos: [
+          {
+            src: "/images/photo-1.jpg",
+            caption: "Senyum terindah yang selalu bikin hari terasa lebih cerah ♡",
+            tag: "MEM_01",
+          },
+          {
+            src: "/images/photo-2.jpg",
+            caption: "Salah satu momen favorit kita yang penuh tawa ✨",
+            tag: "MEM_02",
+          },
+          {
+            src: "/images/photo-3.jpg",
+            caption: "Selalu bersinar dengan kehangatan dan kebaikan hatimu 🌸",
+            tag: "MEM_03",
+          },
+          {
+            src: "/images/photo-4.jpg",
+            caption: "Kenangan manis yang nggak akan pernah terlupakan 💞",
+            tag: "MEM_04",
+          },
+          {
+            src: "/images/photo-5.jpg",
+            caption: "Setiap cerita bersamamu selalu terasa istimewa 🎀",
+            tag: "MEM_05",
+          },
+          {
+            src: "/images/photo-6.jpg",
+            caption: "Semoga di usia ke-24 ini makin banyak momen bahagia! ♡",
+            tag: "MEM_06",
+          },
+          {
+            src: "/images/photo-7.jpg",
+            caption: "Semoga di usia ke-24 ini makin banyak momen bahagia! ♡",
+            tag: "MEM_07",
+          },
+          {
+            src: "/images/photo-8.jpg",
+            caption: "Semoga di usia ke-24 ini makin banyak momen bahagia! ♡",
+            tag: "MEM_08",
+          },
+        ],
+
+        // Dialog Visual Novel dalam Bahasa Indonesia untuk Citlali Chibi
+        companionQuotes: [
+          "seseorang yang sangat spesial sedang berulang tahun ke-24 hari ini! ♡",
+          "Jangan lupa tersenyum manis hari ini ya, Sayangkuu! ✨",
+          "Selamat ulang tahun ke-24! Kamu adalah bintang paling bersinar hari ini! 🌸",
+          "Semoga semua doa dan impian terbaikmu terwujud di usia ke-24 ini! 🎂",
+          "Psst! Sudah buka halaman buku harian '13 DES 2026' di atas belum? ♡",
+        ],
+
+        // Pesan Kejutan Acak untuk Tombol "One More Surprise ♡"
+        surpriseMessages: [
+          {
+            emoji: "🌸",
+            title: "Pengingat Manis Hari Ini ♡",
+            text: "Selamat ulang tahun ke-24, Sayangkuu! Dunia terasa jauh lebih indah dan hangat sejak ada kamu di dalamnya.",
+          },
+          {
+            emoji: "✨",
+            title: "Doa Terbaik Untukmu ✨",
+            text: "Semoga di usia 24 tahun ini, setiap langkahmu selalu dimudahkan, dikelilingi orang-orang baik, dan penuh kebahagiaan.",
+          },
+          {
+            emoji: "🎀",
+            title: "Kamu Sangat Istimewa 🎀",
+            text: "Terima kasih sudah selalu menjadi pribadi yang lembut, ceria, dan menginspirasi. Tetaplah bersinar seperti sekarang!",
+          },
+          {
+            emoji: "💖",
+            title: "Babak Baru Usia 24 💖",
+            text: "Semoga tahun ke-24 ini membawa tawa tanpa henti, kesehatan, dan pencapaian terindah yang selama ini kamu impikan!",
+          },
+           {
+            emoji: "💖",
+            title: "Babak Baru Usia 24 💖",
+            text: "Semoga Dengan Bertambahnya Umurmu, Kamu Bisa Jadi Pribadi Yang Baik Lagi, Panjang Umur, Sehat Selalu, Bahagia Teruss, Semoga Apa Yang Kamu Impikan Dan Cita-citakan Menjadi Nyata Dan Dimudahkan Segala Urusannya. Terima Kasih Telah Menemaniku Sejauh Ini Dan Jadi Bagian Cerita di Hidupku",
+          },
+        ],
+      };
+
+      /* ========================================================================
+         1 & 2. LOADING TRANSITION & AUTOPLAY-SAFE MUSIC CONFIRMATION MODAL
+         ======================================================================== */
+      const bgMusic = document.getElementById("bg-music");
+      const floatingMusicBtn = document.getElementById("floating-music-btn");
+      const musicIcon = document.getElementById("music-icon");
+      const musicStatusLabel = document.getElementById("music-status-label");
+      let isMusicPlaying = false;
+
+      function updateMusicButtonUI() {
+        if (isMusicPlaying) {
+          musicIcon.textContent = "♫";
+          musicStatusLabel.textContent = "Music On";
+          floatingMusicBtn.classList.add("bg-[#FFE1F0]");
+        } else {
+          musicIcon.textContent = "♪";
+          musicStatusLabel.textContent = "Music Off";
+          floatingMusicBtn.classList.remove("bg-[#FFE1F0]");
+        }
+      }
+
+      async function playBackgroundMusic() {
+        try {
+          await bgMusic.play();
+          isMusicPlaying = true;
+        } catch (err) {
+          isMusicPlaying = false;
+        }
+        updateMusicButtonUI();
+      }
+
+      function pauseBackgroundMusic() {
+        bgMusic.pause();
+        isMusicPlaying = false;
+        updateMusicButtonUI();
+      }
+
+      function initLoadingAndMusicFlow() {
+        const loadingScreen = document.getElementById("loading-screen");
+        const loadingBar = document.getElementById("loading-bar");
+        const musicModal = document.getElementById("music-modal");
+        const musicModalCard = document.getElementById("music-modal-card");
+        const btnYes = document.getElementById("btn-music-yes");
+        const btnNo = document.getElementById("btn-music-no");
+
+        const sourceEl = bgMusic.querySelector("source");
+        if (sourceEl && BIRTHDAY_CONFIG.musicSrc) {
+          sourceEl.src = BIRTHDAY_CONFIG.musicSrc;
+          bgMusic.load();
+        }
+
+        requestAnimationFrame(() => {
+          loadingBar.style.width = "100%";
+        });
+
+        setTimeout(() => {
+          loadingScreen.style.opacity = "0";
+          setTimeout(() => {
+            loadingScreen.classList.add("hidden");
+            musicModal.classList.remove("hidden");
+            musicModal.classList.add("flex");
+          }, 420);
+        }, 850);
+
+        function closeMusicModalAndCelebrate(shouldPlayMusic) {
+          if (shouldPlayMusic) {
+            playBackgroundMusic();
+          } else {
+            isMusicPlaying = false;
+            updateMusicButtonUI();
+          }
+
+          musicModalCard.classList.remove("animate-pop-enter");
+          musicModalCard.classList.add("animate-pop-exit");
+          musicModal.style.opacity = "0";
+
+          setTimeout(() => {
+            musicModal.classList.add("hidden");
+            musicModal.classList.remove("flex");
+            floatingMusicBtn.classList.remove("hidden");
+            floatingMusicBtn.classList.add("inline-flex");
+
+            launchMultiDirectionalConfetti();
+            launchCelebrationBurst(200);
+          }, 290);
+        }
+
+        btnYes.addEventListener("click", () => closeMusicModalAndCelebrate(true));
+        btnNo.addEventListener("click", () => closeMusicModalAndCelebrate(false));
+
+        floatingMusicBtn.addEventListener("click", () => {
+          if (isMusicPlaying) {
+            pauseBackgroundMusic();
+          } else {
+            playBackgroundMusic();
+          }
+        });
+      }
+
+      /* ========================================================================
+         3. BIRTHDAY CELEBRATION ANIMATIONS (CONFETTI, HEARTS, STARS & RIBBONS)
+         ======================================================================== */
+      function spawnConfettiBurst(originX, originY, count = 48) {
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+        const colors = ["#FFB6D9", "#C9A7FF", "#E7D9FF", "#FFE1F0", "#8051B5", "#FF7EB9", "#D8E9FF"];
+        const shapes = ["♡", "✦", "★", "🎀", "rect", "ribbon"];
+
+        for (let i = 0; i < count; i++) {
+          const piece = document.createElement("span");
+          piece.className = "confetti-piece select-none font-display font-bold";
+
+          const shape = shapes[Math.floor(Math.random() * shapes.length)];
+          const color = colors[Math.floor(Math.random() * colors.length)];
+
+          if (shape === "rect") {
+            piece.style.width = `${6 + Math.random() * 6}px`;
+            piece.style.height = `${10 + Math.random() * 8}px`;
+            piece.style.backgroundColor = color;
+            piece.style.borderRadius = "3px";
+          } else if (shape === "ribbon") {
+            piece.style.width = "5px";
+            piece.style.height = `${16 + Math.random() * 10}px`;
+            piece.style.backgroundColor = color;
+            piece.style.borderRadius = "999px";
+          } else {
+            piece.textContent = shape;
+            piece.style.color = color;
+            piece.style.fontSize = `${13 + Math.random() * 12}px`;
+          }
+
+          piece.style.left = `${originX}px`;
+          piece.style.top = `${originY}px`;
+          document.body.appendChild(piece);
+
+          const angle = Math.random() * Math.PI * 2;
+          const velocity = 90 + Math.random() * 220;
+          const vx = Math.cos(angle) * velocity;
+          const vy = Math.sin(angle) * velocity - 130;
+          const rotation = (Math.random() - 0.5) * 540;
+
+          // Durasi jatuh diatur antara 2200ms (2.2 detik) hingga 3000ms (3.0 detik)
+          const duration = 3700 + Math.random() * 600;
+
+          piece.animate(
+            [
+              { transform: "translate(0, 0) rotate(0deg) scale(0.5)", opacity: 1 },
+              {
+                transform: `translate(${vx * 0.65}px, ${vy * 0.55 + 80}px) rotate(${rotation * 0.5}deg) scale(1.1)`,
+                opacity: 1,
+                offset: 0.6, // Tetap terlihat jelas hingga 60% durasi jatuh
+              },
+              {
+                transform: `translate(${vx}px, ${vy + 420}px) rotate(${rotation}deg) scale(0.85)`,
+                opacity: 0,
+              },
+            ],
+            {
+              duration,
+              easing: "cubic-bezier(0.25, 0.8, 0.35, 1)", // Gerakan melayang lebih halus
+              fill: "forwards",
+            }
+          ).onfinish = () => piece.remove();
+        }
+      }
+
+      function launchCelebrationBurst(count = 70) {
+        const cx = window.innerWidth / 2;
+        const cy = window.innerHeight * 0.36;
+        spawnConfettiBurst(cx, cy, count);
+      }
+
+      function launchMultiDirectionalConfetti() {
+        const w = window.innerWidth;
+        const h = window.innerHeight;
+        spawnConfettiBurst(w * 0.2, h * 0.42, 42);
+        spawnConfettiBurst(w * 0.8, h * 0.42, 42);
+        setTimeout(() => {
+          spawnConfettiBurst(w * 0.5, h * 0.25, 50);
+        }, 500);
+      }
+
+      function triggerSceneWipe() {
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        const wipe = document.getElementById("scene-wipe");
+        wipe.classList.remove("scene-wipe-active");
+        void wipe.offsetWidth;
+        wipe.classList.add("scene-wipe-active");
+      }
+
+      /* ========================================================================
+         4. HERO INTERACTIONS
+         ======================================================================== */
+      function initHeroInteractions() {
+        const btnOpenSurprise = document.getElementById("btn-open-surprise");
+        const btnHeroSparkle = document.getElementById("btn-hero-sparkle");
+
+        btnOpenSurprise.addEventListener("click", () => {
+          triggerSceneWipe();
+          launchMultiDirectionalConfetti();
+          const gallerySection = document.getElementById("gallery");
+          if (gallerySection) {
+            gallerySection.scrollIntoView({ behavior: "smooth" });
+          }
+        });
+
+        btnHeroSparkle.addEventListener("click", () => {
+          launchCelebrationBurst(85);
+        });
+      }
+
+      /* ========================================================================
+         5. INTERACTIVE PINK 2-SIDED SCRAPBOOK GALLERY MODAL (SWIPE + 3D FLIP)
+         ======================================================================== */
+      let currentSpreadIndex = 0;
+      let isFlippingBook = false;
+
+      // Cute Pastel Ribbon Bow ("Pita") & Pastel Safety Pin ("Peniti") SVGs
+      const RIBBON_BOW_SVG = `
+        <svg viewBox="0 0 48 48" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M22 25L12 40L18 38L23 28" fill="#FFB6D9" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M26 25L36 40L30 38L25 28" fill="#C9A7FF" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M22 23C14 14 5 16 7 25C9 33 17 30 22 25Z" fill="#FF8EC7" stroke="#FFFFFF" stroke-width="2"/>
+          <path d="M26 23C34 14 43 16 41 25C39 33 31 30 26 25Z" fill="#FF8EC7" stroke="#FFFFFF" stroke-width="2"/>
+          <rect x="20" y="19" width="8" height="9" rx="4" fill="#C9A7FF" stroke="#FFFFFF" stroke-width="2"/>
+        </svg>
+      `;
+
+      const SAFETY_PIN_SVG = `
+        <svg viewBox="0 0 48 48" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <g transform="rotate(-32 24 24)">
+            <rect x="10" y="18" width="28" height="12" rx="6" stroke="#8051B5" stroke-width="3.2" fill="rgba(255,255,255,0.65)"/>
+            <circle cx="13" cy="24" r="3.5" fill="#FFB6D9" stroke="#8051B5" stroke-width="2"/>
+            <path d="M31 16H37C39.2 16 41 17.8 41 20V28C41 30.2 39.2 32 37 32H31V16Z" fill="#FF8EC7" stroke="#FFFFFF" stroke-width="2"/>
+            <circle cx="36" cy="24" r="2" fill="#FFFFFF"/>
+          </g>
+        </svg>
+      `;
+
+      function renderGallery() {
+        const triggerCard = document.getElementById("gallery-section-card");
+        const triggerBtn = document.getElementById("btn-open-gallery-book");
+        const modal = document.getElementById("gallery-book-modal");
+        const closeBtn = document.getElementById("gallery-book-close");
+        const spreadEl = document.getElementById("pink-book-spread");
+        const leafLayer = document.getElementById("book-leaf-layer");
+        const leftPage = document.getElementById("book-left-page");
+        const rightPage = document.getElementById("book-right-page");
+
+        const leftImg = document.getElementById("book-left-img");
+        const leftCaption = document.getElementById("book-left-caption");
+        const leftTag = document.getElementById("book-left-tag");
+        const leftPageNum = document.getElementById("book-left-pagenum");
+        const leftOrnament = document.getElementById("book-left-ornament");
+
+        const rightImg = document.getElementById("book-right-img");
+        const rightCaption = document.getElementById("book-right-caption");
+        const rightTag = document.getElementById("book-right-tag");
+        const rightPageNum = document.getElementById("book-right-pagenum");
+        const rightOrnament = document.getElementById("book-right-ornament");
+
+        const spreadIndicator = document.getElementById("book-spread-indicator");
+        const btnPrev = document.getElementById("book-btn-prev");
+        const btnNext = document.getElementById("book-btn-next");
+
+        const photos = BIRTHDAY_CONFIG.galleryPhotos;
+        const totalSpreads = Math.max(1, Math.ceil(photos.length / 2));
+
+        function populatePageSide(photoIndex, imgEl, captionEl, tagEl, pageNumEl, ornamentEl, isLeftSide) {
+          const item = photos[photoIndex];
+          if (!item) {
+            imgEl.src = `https://placehold.co/500x500/FFE1F0/8051B5?text=Ainul+24th`;
+            captionEl.textContent = "Masih banyak cerita indah berikutnya ♡";
+            tagEl.textContent = "NEXT";
+            pageNumEl.textContent = `Halaman ${photoIndex + 1}`;
+            ornamentEl.innerHTML = isLeftSide ? RIBBON_BOW_SVG : SAFETY_PIN_SVG;
+            return;
+          }
+
+          const fallbackUrl = `https://placehold.co/500x500/FFE1F0/8051B5?text=Foto+${photoIndex + 1}`;
+          imgEl.onerror = function () {
+            this.onerror = null;
+            this.src = fallbackUrl;
+          };
+          imgEl.src = item.src;
+          imgEl.alt = item.caption;
+          captionEl.textContent = item.caption;
+          tagEl.textContent = item.tag || `MEM_0${photoIndex + 1}`;
+          pageNumEl.textContent = `Halaman ${photoIndex + 1}`;
+
+          // Alternate Ribbon Bow ("Pita") and Safety Pin ("Peniti") SVGs on photo corners
+          const useRibbon = (photoIndex + (isLeftSide ? 0 : 1)) % 2 === 0;
+          ornamentEl.innerHTML = useRibbon ? RIBBON_BOW_SVG : SAFETY_PIN_SVG;
+        }
+
+        function updateSpreadContent(animateRefresh = false) {
+          const leftIdx = currentSpreadIndex * 2;
+          const rightIdx = leftIdx + 1;
+
+          populatePageSide(leftIdx, leftImg, leftCaption, leftTag, leftPageNum, leftOrnament, true);
+          populatePageSide(rightIdx, rightImg, rightCaption, rightTag, rightPageNum, rightOrnament, false);
+
+          const shownEnd = Math.min(rightIdx + 1, photos.length);
+          spreadIndicator.textContent = `Hal. ${leftIdx + 1}-${shownEnd} / ${photos.length}`;
+
+          if (animateRefresh) {
+            leftPage.classList.remove("book-spread-refresh");
+            rightPage.classList.remove("book-spread-refresh");
+            void leftPage.offsetWidth;
+            leftPage.classList.add("book-spread-refresh");
+            rightPage.classList.add("book-spread-refresh");
+          }
+        }
+
+        function flipToSpread(direction) {
+          if (isFlippingBook) return;
+          isFlippingBook = true;
+
+          const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+          const nextSpread =
+            direction === "next"
+              ? (currentSpreadIndex + 1) % totalSpreads
+              : (currentSpreadIndex - 1 + totalSpreads) % totalSpreads;
+
+          if (prefersReduced) {
+            currentSpreadIndex = nextSpread;
+            updateSpreadContent(false);
+            isFlippingBook = false;
+            return;
+          }
+
+          // Create 3D turning book leaf animation
+          const leaf = document.createElement("div");
+          leaf.className = `book-turning-leaf ${direction === "next" ? "turn-next" : "turn-prev"}`;
+          leafLayer.innerHTML = "";
+          leafLayer.appendChild(leaf);
+
+          setTimeout(() => {
+            currentSpreadIndex = nextSpread;
+            updateSpreadContent(true);
+          }, 240);
+
+          setTimeout(() => {
+            leafLayer.innerHTML = "";
+            isFlippingBook = false;
+          }, 590);
+        }
+
+        function openGalleryBookModal() {
+          currentSpreadIndex = 0;
+          updateSpreadContent(false);
+          modal.classList.remove("hidden", "is-closing");
+          modal.classList.add("flex");
+          document.body.style.overflow = "hidden";
+
+          requestAnimationFrame(() => {
+            modal.classList.add("is-open");
+          });
+
+          launchCelebrationBurst(50);
+        }
+
+        function closeGalleryBookModal() {
+          modal.classList.remove("is-open");
+          modal.classList.add("is-closing");
+          setTimeout(() => {
+            modal.classList.add("hidden");
+            modal.classList.remove("flex", "is-closing");
+            document.body.style.overflow = "";
+          }, 290);
+        }
+
+        triggerCard.addEventListener("click", openGalleryBookModal);
+        triggerCard.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            openGalleryBookModal();
+          }
+        });
+
+        triggerBtn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          openGalleryBookModal();
+        });
+
+        btnNext.addEventListener("click", () => flipToSpread("next"));
+        btnPrev.addEventListener("click", () => flipToSpread("prev"));
+        closeBtn.addEventListener("click", closeGalleryBookModal);
+
+        modal.addEventListener("click", (e) => {
+          if (e.target === modal) {
+            closeGalleryBookModal();
+          }
+        });
+
+        // Touch & Mouse Swipe Gestures on the Pink Book Spread
+        let startX = 0;
+        let startY = 0;
+        let isDragging = false;
+
+        spreadEl.addEventListener(
+          "touchstart",
+          (e) => {
+            if (e.touches.length !== 1) return;
+            startX = e.touches[0].clientX;
+            startY = e.touches[0].clientY;
+            isDragging = true;
+          },
+          { passive: true }
+        );
+
+        spreadEl.addEventListener(
+          "touchend",
+          (e) => {
+            if (!isDragging || e.changedTouches.length !== 1) return;
+            isDragging = false;
+            const dx = e.changedTouches[0].clientX - startX;
+            const dy = e.changedTouches[0].clientY - startY;
+            if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+              flipToSpread(dx < 0 ? "next" : "prev");
+            }
+          },
+          { passive: true }
+        );
+
+        spreadEl.addEventListener("mousedown", (e) => {
+          startX = e.clientX;
+          startY = e.clientY;
+          isDragging = true;
+        });
+
+        window.addEventListener("mouseup", (e) => {
+          if (!isDragging) return;
+          isDragging = false;
+          if (modal.classList.contains("hidden")) return;
+          const dx = e.clientX - startX;
+          const dy = e.clientY - startY;
+          if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) {
+            flipToSpread(dx < 0 ? "next" : "prev");
+          }
+        });
+
+        document.addEventListener("keydown", (e) => {
+          if (modal.classList.contains("hidden")) return;
+          if (e.key === "Escape") closeGalleryBookModal();
+          if (e.key === "ArrowLeft") flipToSpread("prev");
+          if (e.key === "ArrowRight") flipToSpread("next");
+        });
+      }
+
+      /* ========================================================================
+         6. ROMANTIC DIARY / BOOK-PAGE BIRTHDAY LETTER MODAL
+         ======================================================================== */
+      function initBookLetterModal() {
+        const triggerCard = document.getElementById("letter-section-card");
+        const triggerBtn = document.getElementById("btn-open-letter");
+        const modal = document.getElementById("book-letter-modal");
+        const closeBtn = document.getElementById("book-letter-close");
+        const scrollBody = document.getElementById("diary-letter-scroll");
+
+        function openDiaryModal() {
+          scrollBody.scrollTop = 0;
+          modal.classList.remove("hidden", "is-closing");
+          modal.classList.add("flex");
+          document.body.style.overflow = "hidden";
+
+          requestAnimationFrame(() => {
+            modal.classList.add("is-open");
+          });
+
+          launchCelebrationBurst(48);
+        }
+
+        function closeDiaryModal() {
+          modal.classList.remove("is-open");
+          modal.classList.add("is-closing");
+          setTimeout(() => {
+            modal.classList.add("hidden");
+            modal.classList.remove("flex", "is-closing");
+            document.body.style.overflow = "";
+          }, 290);
+        }
+
+        triggerCard.addEventListener("click", openDiaryModal);
+        triggerCard.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            openDiaryModal();
+          }
+        });
+
+        triggerBtn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          openDiaryModal();
+        });
+
+        closeBtn.addEventListener("click", closeDiaryModal);
+
+        modal.addEventListener("click", (e) => {
+          if (e.target === modal) {
+            closeDiaryModal();
+          }
+        });
+
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape" && !modal.classList.contains("hidden")) {
+            closeDiaryModal();
+          }
+        });
+      }
+
+      /* ========================================================================
+         7. VISUAL NOVEL TYPEWRITER DIALOGUE & CITLALI COMPANION INTERACTION
+         ======================================================================== */
+      let typewriterTimer = null;
+
+      function typeDialogueText(targetEl, message) {
+        if (!targetEl) return;
+        clearInterval(typewriterTimer);
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          targetEl.textContent = message;
+          return;
+        }
+        targetEl.textContent = "";
+        let idx = 0;
+        typewriterTimer = setInterval(() => {
+          targetEl.textContent += message.charAt(idx);
+          idx++;
+          if (idx >= message.length) {
+            clearInterval(typewriterTimer);
+          }
+        }, 28);
+      }
+
+      function initCompanionDialogue() {
+        const avatarBtn = document.getElementById("companion-avatar-btn");
+        const svgWrap = document.getElementById("companion-svg-wrap");
+        const textEl = document.getElementById("vn-typewriter-text");
+        let quoteIndex = 0;
+
+        avatarBtn.addEventListener("click", () => {
+          quoteIndex = (quoteIndex + 1) % BIRTHDAY_CONFIG.companionQuotes.length;
+          svgWrap.classList.remove("animate-companion-talk");
+          void svgWrap.offsetWidth;
+          svgWrap.classList.add("animate-companion-talk");
+          typeDialogueText(textEl, BIRTHDAY_CONFIG.companionQuotes[quoteIndex]);
+        });
+      }
+
+      /* ========================================================================
+         8 & 9. MISIDE NOTIFICATION MODAL & 24TH BIRTHDAY CAKE INTERACTION
+         ======================================================================== */
+      const surpriseModal = document.getElementById("surprise-modal");
+      const surpriseModalCard = document.getElementById("surprise-modal-card");
+      const surpriseWindowTag = document.getElementById("surprise-modal-window-tag");
+      const surpriseEmoji = document.getElementById("surprise-emoji");
+      const surpriseTitle = document.getElementById("surprise-modal-title");
+      const surpriseText = document.getElementById("surprise-text");
+
+      function showMiSideNotification({ tag, emoji, title, text }) {
+        surpriseWindowTag.textContent = tag || "Birthday_Notification.vn ♡";
+        surpriseEmoji.textContent = emoji || "🎂";
+        surpriseTitle.textContent = title;
+        surpriseText.textContent = text;
+
+        surpriseModalCard.classList.remove("animate-pop-exit");
+        surpriseModalCard.classList.add("animate-pop-enter");
+        surpriseModal.classList.remove("hidden");
+        surpriseModal.classList.add("flex");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeMiSideNotification() {
+        surpriseModalCard.classList.remove("animate-pop-enter");
+        surpriseModalCard.classList.add("animate-pop-exit");
+        setTimeout(() => {
+          surpriseModal.classList.add("hidden");
+          surpriseModal.classList.remove("flex");
+          document.body.style.overflow = "";
+        }, 270);
+      }
+
+      function initCakeAndSurprise() {
+        const candles = document.querySelectorAll(".cake-candle");
+        const cakeWrapper = document.getElementById("cake-wrapper");
+        const topper24Badge = document.getElementById("topper-24-badge");
+        const btnBlowCandles = document.getElementById("btn-blow-candles");
+        const btnReplayCake = document.getElementById("btn-replay-cake");
+
+        const btnMoreSurprise = document.getElementById("btn-more-surprise");
+        const surpriseClose = document.getElementById("surprise-close");
+        const surpriseOkBtn = document.getElementById("surprise-ok-btn");
+        let lastSurpriseIdx = -1;
+
+        btnBlowCandles.addEventListener("click", () => {
+          candles.forEach((candle, index) => {
+            setTimeout(() => {
+              candle.classList.add("candle-blown");
+            }, index * 140);
+          });
+
+          cakeWrapper.classList.remove("cake-bounce");
+          topper24Badge.classList.remove("topper-24-celebrate");
+          void cakeWrapper.offsetWidth;
+          cakeWrapper.classList.add("cake-bounce");
+          topper24Badge.classList.add("topper-24-celebrate");
+
+          launchMultiDirectionalConfetti();
+
+          setTimeout(() => {
+            showMiSideNotification({
+              tag: "Wish_Granted_24th.vn ♡",
+              emoji: "🎂",
+              title: "Yeay! Selamat ulang tahun ke-24, Ainul! ♡",
+              text: "Semoga semua harapan dan impian indahmu menjadi kenyataan!",
+            });
+          }, 520);
+        });
+
+        btnReplayCake.addEventListener("click", () => {
+          candles.forEach((candle) => {
+            candle.classList.remove("candle-blown");
+          });
+          cakeWrapper.classList.remove("cake-bounce");
+          topper24Badge.classList.remove("topper-24-celebrate");
+          void cakeWrapper.offsetWidth;
+          cakeWrapper.classList.add("cake-bounce");
+          topper24Badge.classList.add("topper-24-celebrate");
+          launchCelebrationBurst(55);
+        });
+
+        btnMoreSurprise.addEventListener("click", () => {
+          const list = BIRTHDAY_CONFIG.surpriseMessages;
+          let idx = Math.floor(Math.random() * list.length);
+          if (list.length > 1 && idx === lastSurpriseIdx) {
+            idx = (idx + 1) % list.length;
+          }
+          lastSurpriseIdx = idx;
+          const item = list[idx];
+
+          showMiSideNotification({
+            tag: "Sweet_Surprise.vn ♡",
+            emoji: item.emoji,
+            title: item.title,
+            text: item.text,
+          });
+          launchCelebrationBurst(60);
+        });
+
+        surpriseClose.addEventListener("click", closeMiSideNotification);
+        surpriseOkBtn.addEventListener("click", closeMiSideNotification);
+        surpriseModal.addEventListener("click", (e) => {
+          if (e.target === surpriseModal) {
+            closeMiSideNotification();
+          }
+        });
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape" && !surpriseModal.classList.contains("hidden")) {
+            closeMiSideNotification();
+          }
+        });
+      }
+
+      /* ========================================================================
+         10. AMBIENT FLOATING HEARTS, STARS, PETALS, CURSOR SPARKLES & SCROLL REVEAL
+         ======================================================================== */
+      function initAmbientAtmosphere() {
+        const container = document.getElementById("ambient-hearts-layer");
+        const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        if (prefersReduced) return;
+
+        const glyphs = ["♡", "♥", "✦", "🌸", "✿"];
+        const palette = ["#FFB6D9", "#C9A7FF", "#E85D9E", "#B58DF7"];
+
+        setInterval(() => {
+          if (document.hidden) return;
+          const el = document.createElement("span");
+          el.className = "ambient-float-item select-none";
+          el.textContent = glyphs[Math.floor(Math.random() * glyphs.length)];
+          el.style.left = `${4 + Math.random() * 92}vw`;
+          el.style.fontSize = `${12 + Math.random() * 14}px`;
+          el.style.color = palette[Math.floor(Math.random() * palette.length)];
+          el.style.setProperty("--drift-x", `${(Math.random() - 0.5) * 80}px`);
+
+          const duration = 7 + Math.random() * 5;
+          el.style.animationDuration = `${duration}s`;
+          container.appendChild(el);
+          setTimeout(() => el.remove(), duration * 1000);
+        }, 1600);
+
+        setInterval(() => {
+          if (document.hidden) return;
+          const star = document.createElement("span");
+          star.className = "ambient-star-twinkle select-none";
+          star.textContent = Math.random() > 0.4 ? "✦" : "⋆";
+          star.style.left = `${5 + Math.random() * 90}vw`;
+          star.style.top = `${8 + Math.random() * 82}vh`;
+          star.style.fontSize = `${11 + Math.random() * 10}px`;
+          star.style.color = palette[Math.floor(Math.random() * palette.length)];
+          container.appendChild(star);
+          setTimeout(() => star.remove(), 3400);
+        }, 1400);
+
+        const isTouchDevice = "ontouchstart" in window || navigator.maxTouchPoints > 0;
+        if (!isTouchDevice) {
+          let lastSparkleTime = 0;
+          window.addEventListener(
+            "mousemove",
+            (e) => {
+              const now = Date.now();
+              if (now - lastSparkleTime < 95) return;
+              lastSparkleTime = now;
+
+              const sp = document.createElement("span");
+              sp.className = "cursor-sparkle select-none";
+              sp.textContent = Math.random() > 0.5 ? "✦" : "♡";
+              sp.style.left = `${e.clientX}px`;
+              sp.style.top = `${e.clientY}px`;
+              sp.style.color = palette[Math.floor(Math.random() * palette.length)];
+              document.body.appendChild(sp);
+              setTimeout(() => sp.remove(), 750);
+            },
+            { passive: true }
+          );
+        }
+      }
+
+      function initScrollRevealAndBackToTop() {
+        const revealEls = document.querySelectorAll(".reveal-section");
+        const backToTopBtn = document.getElementById("btn-back-to-top");
+
+        if ("IntersectionObserver" in window) {
+          const observer = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add("is-visible");
+                  observer.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.12 }
+          );
+          revealEls.forEach((el) => observer.observe(el));
+        } else {
+          revealEls.forEach((el) => el.classList.add("is-visible"));
+        }
+
+        window.addEventListener(
+          "scroll",
+          () => {
+            if (window.scrollY > 360) {
+              backToTopBtn.classList.remove("hidden");
+              backToTopBtn.classList.add("flex");
+            } else {
+              backToTopBtn.classList.add("hidden");
+              backToTopBtn.classList.remove("flex");
+            }
+          },
+          { passive: true }
+        );
+
+        backToTopBtn.addEventListener("click", () => {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+
+      /* ========================================================================
+         INITIALIZE ALL COMPONENTS ON DOM READY
+         ======================================================================== */
+      document.addEventListener("DOMContentLoaded", () => {
+        initLoadingAndMusicFlow();
+        initHeroInteractions();
+        renderGallery();
+        initBookLetterModal();
+        initCompanionDialogue();
+        initCakeAndSurprise();
+        initAmbientAtmosphere();
+        initScrollRevealAndBackToTop();
+      });
+    </script>
+  </body>
+</html>
